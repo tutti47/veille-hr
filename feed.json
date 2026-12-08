@@ -1,16 +1,146 @@
 {
-  "updated": "2026-12-07T17:48:01.859765+00:00",
+  "updated": "2026-12-08T17:23:40.048894+00:00",
   "items": [
     {
+      "id": "65382429a47262ce129409fb9fbfc94f",
+      "title": "EU Splits Over Charging International Flights for Carbon",
+      "source": "Skift",
+      "link": "https://skift.com/2026/12/08/eu-splits-over-charging-international-flights-for-carbon/",
+      "excerpt": "The EU Council presidency wants international flights kept out of Europe’s carbon market, while a European Parliament committee voted to keep them in. Airlines face months of uncertainty over what they&apos;ll pay for emissions on flights leaving Europe until a final decision is ",
+      "cat": "innovation",
+      "geo": "international",
+      "geo_label": "International",
+      "date": "À l'instant",
+      "iso_date": "2026-12-08T17:09:15+00:00",
+      "alert": false
+    },
+    {
+      "id": "c7426de948daca4f0444ed133468021e",
+      "title": "Hotel Pitrizza rejoint Cheval Blanc à l’été 2027 - TendanceHotellerie",
+      "source": "Google News",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWWNxV3BCbUUtUWNWODRpNHc5MHk0djc4TnVqYkFFdnVvT3JWUkVVcVlNaGM2RG40VTJUSnpvWHpkeWE3NVhsZm9hZHhZMVV2WlM0Y3V2OENTX0tjZnN3THdTaDgweDkzTkRnMzNEcm9IOUxteGxpcXpOVW54RXNTZ29mYjVBRGwwd1E5TFlYbExiQUtMYU5NYm1YaFdBMzRoS1dTczlwcDZfbklJeDRpRGNManQ3LVNrb2FkWG11ZjBEb1NyXzFrUmtySUd4Zw?oc=5",
+      "excerpt": "Hotel Pitrizza rejoint Cheval Blanc à l’été 2027&nbsp;&nbsp;TendanceHotellerie",
+      "cat": "concurrence",
+      "geo": "france",
+      "geo_label": "France",
+      "date": "À l'instant",
+      "iso_date": "2026-12-08T17:01:33+00:00",
+      "alert": true
+    },
+    {
+      "id": "986b04d7ef81cdfe5e5b8b2863bc12de",
+      "title": "DMOs Own Almost Nothing in Distribution But Still Have to Prove What Works",
+      "source": "Skift",
+      "link": "https://skift.com/2026/12/08/dmos-own-almost-nothing-in-distribution-but-still-have-to-prove-what-works/",
+      "excerpt": "Destination marketers own no rooms or seats, yet they answer for the arrivals their partners deliver, and most can&apos;t say which partner dollars change behavior. What they can control is how they run their budgets and partnerships to answer that question, and how complete and ",
+      "cat": "tendance",
+      "geo": "international",
+      "geo_label": "International",
+      "date": "À l'instant",
+      "iso_date": "2026-12-08T16:52:14+00:00",
+      "alert": false
+    },
+    {
+      "id": "6f46f8a8e93249b63e86f834e12e8dfd",
+      "title": "Trois ours de 30 000 roses rouges au George V : les hôtels parisiens dévoilent leurs sapins de Noël - Paris Select Book",
+      "source": "Google News",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbGwwcUhNa2lZbzJ5TVhPRmRWVVY3dGRWb2NHekQxcGFpcW53TXVrSEh3aW0tTk9wTDBwQ0FZdDdJVHMtdmd1QjdEUjAtWGlzZGVBWXZVckhTSkVhb2F4Z01qazJEd2NuM0FzU19YVzVUeXY5Rmt1b0FyT1RaRVdQS2hQdnEyZjQyZFViTlV3XzBtbnlWaExFN1BubUNBLWhaN0pucEhxVnMteENMcFhKMFNLczlWNnRSQ1pPeER4bE5DQXB2Y0h1aDF3Z050MkpxajNCUkwxOGo?oc=5",
+      "excerpt": "Trois ours de 30 000 roses rouges au George V : les hôtels parisiens dévoilent leurs sapins de Noël&nbsp;&nbsp;Paris Select Book",
+      "cat": "tendance",
+      "geo": "france",
+      "geo_label": "France",
+      "date": "Il y a 3h",
+      "iso_date": "2026-12-08T13:55:37+00:00",
+      "alert": false
+    },
+    {
+      "id": "f3d2e5f0a9319db2aac68f44945c71db",
+      "title": "What Oyo’s IPO Tells Us About India’s Place in the World",
+      "source": "Skift",
+      "link": "https://skift.com/2026/12/08/what-oyos-ipo-tells-us-about-indias-place-in-the-world/",
+      "excerpt": "India&apos;s emerging multinationals are finding that global ownership — and the ability to finance and sustain it — matters more than global brand recognition.",
+      "cat": "innovation",
+      "geo": "international",
+      "geo_label": "International",
+      "date": "Il y a 5h",
+      "iso_date": "2026-12-08T12:18:30+00:00",
+      "alert": false
+    },
+    {
+      "id": "c8768fcea09d27a62bfd5f1dc5d92909",
+      "title": "Les nouveaux hôtels de Paris et d'Ile-de-France, nos bonnes adresses et dernières découvertes - Sortir à Paris",
+      "source": "Google News",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPb2dWd3dRUWtXTy1TU1p5VlR3OHZVWTJoZjg2dGx6WVJIVl9fQU1uU0M1YU05VmUxWUtUQjNDbGFyQmlmWVVUUzRLVkNwYUVPczQzeVRhaThyN1M2dzlUd0FiQnc1M3FScF96c3hDTGVvb1hFbjVBaTNHRDJJb0N3bzNCZ0pZNlZZSHJHWXFZaV8?oc=5",
+      "excerpt": "Les nouveaux hôtels de Paris et d'Ile-de-France, nos bonnes adresses et dernières découvertes&nbsp;&nbsp;Sortir à Paris",
+      "cat": "ouverture",
+      "geo": "france",
+      "geo_label": "France",
+      "date": "Il y a 10h",
+      "iso_date": "2026-12-08T07:14:36+00:00",
+      "alert": false
+    },
+    {
+      "id": "39763f3cf6ede637ae5422bacbacfbf3",
+      "title": "Minor Joins Uzbekistan’s Hotel Rush, With Central Asia in Its Sights",
+      "source": "Skift",
+      "link": "https://skift.com/2026/12/07/minor-joins-uzbekistans-hotel-rush-with-central-asia-in-its-sights/",
+      "excerpt": "International brands are moving on Uzbekistan as arrivals surge. Thailand&apos;s Minor is arriving late and cautiously, with one franchised conversion in Tashkent, but its Europe CEO has already named Kazakhstan, Kyrgyzstan and the Silk Road cities as next.",
+      "cat": "innovation",
+      "geo": "international",
+      "geo_label": "International",
+      "date": "Il y a 15h",
+      "iso_date": "2026-12-08T02:08:00+00:00",
+      "alert": false
+    },
+    {
+      "id": "501989a4d00a206b010ed56c6917d47a",
+      "title": "Tripadvisor Names Interim CEO, Moves Up Transition by Six Weeks",
+      "source": "Skift",
+      "link": "https://skift.com/2026/12/07/tripadvisor-names-interim-ceo-moves-up-transition-by-six-weeks/",
+      "excerpt": "Tripadvisor will soon have an interim CEO and interim CFO, Kristen Dalton, while the board looks for replacements.",
+      "cat": "tendance",
+      "geo": "international",
+      "geo_label": "International",
+      "date": "Il y a 16h",
+      "iso_date": "2026-12-08T00:42:29+00:00",
+      "alert": false
+    },
+    {
+      "id": "1c3dc518433f4f13859784cce2b09cd5",
+      "title": "Allegiant Targets More Credit Card Revenue, Says Expedia Deal Added $15 Million",
+      "source": "Skift",
+      "link": "https://skift.com/2026/12/07/allegiant-targets-more-credit-card-revenue-says-expedia-deal-added-15-million/",
+      "excerpt": "Allegiant&apos;s path to mid-teens margins depends more on its credit card than on its fares.",
+      "cat": "innovation",
+      "geo": "international",
+      "geo_label": "International",
+      "date": "Il y a 19h",
+      "iso_date": "2026-12-07T21:44:21+00:00",
+      "alert": false
+    },
+    {
+      "id": "f9f6e2809aa8f2ec4e1ebfbb04671bd7",
+      "title": "Mandarin Oriental Plans 2028 Debut in Mexico With Kanai Resort - Recommend Magazine",
+      "source": "Google News",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTUNGVlE5REFGQnNuZmhCUGdKLXNYcHFCS3BrMVRfT1NMak9YZFVxNVh1RkR1OUtsOXJyVEhwbEpYam1tRUd0ZW5oTHNybjB2QWQxaWVOUkZibWhlOGxkZlRScEhoSUZyNHdXZTRLblljNXdtSHVsTklYcTJfNm9QV1VIYlRuS0ZrQzNCUnVNZHBPYjRaOU41WA?oc=5",
+      "excerpt": "Mandarin Oriental Plans 2028 Debut in Mexico With Kanai Resort&nbsp;&nbsp;Recommend Magazine",
+      "cat": "concurrence",
+      "geo": "international",
+      "geo_label": "International",
+      "date": "Il y a 23h",
+      "iso_date": "2026-12-07T17:48:24+00:00",
+      "alert": false
+    },
+    {
       "id": "c90adfa59375a99f76d87ec34e673926",
-      "title": "Amadeus Nears Billion-Dollar Deal to Buy Hotel Revenue Management Leader Ideas",
+      "title": "Amadeus Nears Billion-Dollar Deal to Buy Hotel Revenue Management Leader Ideas: Scoop",
       "source": "Skift",
       "link": "https://skift.com/2026/12/07/amadeus-nears-billion-dollar-deal-to-buy-hotel-revenue-management-leader-ideas/",
       "excerpt": "Nearly a decade after buying TravelClick, Amadeus is looking to make another billion-dollar investment in the technology that underpins the hotel business.",
       "cat": "tendance",
       "geo": "international",
       "geo_label": "International",
-      "date": "À l'instant",
+      "date": "Il y a 1 j",
       "iso_date": "2026-12-07T17:01:23+00:00",
       "alert": false
     },
@@ -23,22 +153,9 @@
       "cat": "innovation",
       "geo": "international",
       "geo_label": "International",
-      "date": "À l'instant",
+      "date": "Il y a 1 j",
       "iso_date": "2026-12-07T16:54:03+00:00",
       "alert": false
-    },
-    {
-      "id": "8ce064935e6bda2a1a1439d030383214",
-      "title": "Oyo Parent Prism Finally Launches Its IPO, Pitching Itself as a Global Platform",
-      "source": "Skift",
-      "link": "https://skift.com/2026/12/07/oyo-parent-prism-finally-launches-its-ipo-pitching-itself-as-a-global-platform/",
-      "excerpt": "Ritesh Agarwal wants investors to value Prism as a global hospitality platform built in India, not a hotel company. With more than half its bookings now coming from the U.S., the test is whether it can keep growing without more acquisitions or more debt.",
-      "cat": "concurrence",
-      "geo": "international",
-      "geo_label": "International",
-      "date": "Il y a 1h",
-      "iso_date": "2026-12-07T16:21:14+00:00",
-      "alert": true
     },
     {
       "id": "f67fc8e8d43b741a978c7d3867fa8fdb",
@@ -49,60 +166,8 @@
       "cat": "tendance",
       "geo": "france",
       "geo_label": "France",
-      "date": "Il y a 3h",
+      "date": "Il y a 1 j",
       "iso_date": "2026-12-07T14:15:39+00:00",
-      "alert": false
-    },
-    {
-      "id": "dde868edbb8ef436f70faf333834e2d9",
-      "title": "What Travelers Want in 2027: New Signals for Hotels on Loyalty, Luxury, and Discovery",
-      "source": "Skift",
-      "link": "https://skift.com/2026/12/07/gha-travel-trends-hotel-choice-2027/",
-      "excerpt": "New research from Global Hotel Alliance reveals how shifting traveler priorities around experiences, loyalty, and AI are influencing hotel choice, offering independent brands new opportunities to attract guests and strengthening relationships.",
-      "cat": "innovation",
-      "geo": "international",
-      "geo_label": "International",
-      "date": "Il y a 3h",
-      "iso_date": "2026-12-07T14:00:00+00:00",
-      "alert": false
-    },
-    {
-      "id": "40e6e570276d7341a8b87a47a82c0c01",
-      "title": "C'est le roi des sauces, mais aussi des amuse-bouches: dîner chez Peter Knogl, 19 points à Bâle - www.gaultmillau.ch",
-      "source": "Google News",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQa1N5NUx6TnU1MWRHM2FMdnVualFWRUF0RG9zUVZKQ3YtQmREWmd0RmdlSEpYMXhuUFVrZ3VNa1FnN19UeHhnRE1QV25oVl93b0xjMVlNTkRQSDBlMEJ1SEdXTi1SZkMzTFpuT2hSYmxiLVJKRWlxYWdCR083RWxnczYzcDNnamI1UU93dldZZw?oc=5",
-      "excerpt": "C'est le roi des sauces, mais aussi des amuse-bouches: dîner chez Peter Knogl, 19 points à Bâle&nbsp;&nbsp;www.gaultmillau.ch",
-      "cat": "tendance",
-      "geo": "france",
-      "geo_label": "France",
-      "date": "Il y a 4h",
-      "iso_date": "2026-12-07T13:41:49+00:00",
-      "alert": false
-    },
-    {
-      "id": "1ff344c642ffff48fc815fe4c8847eb8",
-      "title": "The Forgotten Conference That Changed the Airline Industry",
-      "source": "Skift",
-      "link": "https://skift.com/2026/12/07/the-forgotten-conference-that-changed-the-airline-industry/",
-      "excerpt": "In 1929, airline executives gathered in Kansas City to work out the commercial mechanics of air travel. Two companies that emerged from the industry&apos;s subsequent efforts, ATPCO and ARC, remain central to how flights are sold today.",
-      "cat": "innovation",
-      "geo": "international",
-      "geo_label": "International",
-      "date": "Il y a 5h",
-      "iso_date": "2026-12-07T12:46:07+00:00",
-      "alert": false
-    },
-    {
-      "id": "64a22da05d3d0533b8666ae575c1845e",
-      "title": "Les hôtels détente avec spa à Paris et en Ile-de-France, nos bonnes adresses - Sortir à Paris",
-      "source": "Google News",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMC1FWnlXNjhHQjR2WG10QmY4QUN3VlBVSUU3ZGZjNTFXV3lFb2RCNVdyYi1obng3Q0hzSXhwNGc0OUhPc1U0MnlNaTlBTEp6YnRiQWJyeVp1YVEyX240X1p6Q3l4ZTY4WEtxYk9laTF1YVkwZV9kTzR4Rk12bmdvdktiSGljcDMwcXJfUkkzeHJMMGE4SzA2SmJVNmF1UGlWaWlic3hOVEZXWmp6VDdqOUtvR1ZLVVhTcWxyNUE2NnVOYzdIVHhTcEtHUzJBVjlJaGJqZ3MwMEU?oc=5",
-      "excerpt": "Les hôtels détente avec spa à Paris et en Ile-de-France, nos bonnes adresses&nbsp;&nbsp;Sortir à Paris",
-      "cat": "tendance",
-      "geo": "france",
-      "geo_label": "France",
-      "date": "Il y a 5h",
-      "iso_date": "2026-12-07T12:34:14+00:00",
       "alert": false
     },
     {
@@ -114,7 +179,7 @@
       "cat": "tendance",
       "geo": "france",
       "geo_label": "Vendée",
-      "date": "Il y a 8h",
+      "date": "Il y a 1 j",
       "iso_date": "2026-12-07T08:50:02+00:00",
       "alert": false
     },
@@ -127,99 +192,21 @@
       "cat": "concurrence",
       "geo": "international",
       "geo_label": "International",
-      "date": "Il y a 11h",
-      "iso_date": "2026-12-07T06:32:50+00:00",
+      "date": "Il y a 1 j",
+      "iso_date": "2026-12-07T06:32:51+00:00",
       "alert": false
     },
     {
-      "id": "6db48c8245304fc2fa94a90ffbd5dfb2",
-      "title": "Queensland Courts India, With a Direct Flight on Its Wish List",
-      "source": "Skift",
-      "link": "https://skift.com/2026/12/07/queensland-courts-india-with-a-direct-flight-on-its-wish-list/",
-      "excerpt": "Queensland wants a bigger share of Australia&apos;s Indian market, but a direct flight is only part of it. The state has to win more holidaymakers and persuade Indians already visiting family or studying elsewhere in Australia to add it to their trip.",
-      "cat": "innovation",
-      "geo": "international",
-      "geo_label": "International",
-      "date": "Il y a 12h",
-      "iso_date": "2026-12-07T05:30:00+00:00",
-      "alert": false
-    },
-    {
-      "id": "c8768fcea09d27a62bfd5f1dc5d92909",
-      "title": "Les nouveaux hôtels de Paris et d'Ile-de-France, nos bonnes adresses et dernières découvertes - Sortir à Paris",
+      "id": "6823a9a44cb8474843cf55d732eb1dc1",
+      "title": "Mandarin Oriental Is Opening a Luxury Resort Inside a UNESCO Geopark - Yahoo",
       "source": "Google News",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPb2dWd3dRUWtXTy1TU1p5VlR3OHZVWTJoZjg2dGx6WVJIVl9fQU1uU0M1YU05VmUxWUtUQjNDbGFyQmlmWVVUUzRLVkNwYUVPczQzeVRhaThyN1M2dzlUd0FiQnc1M3FScF96c3hDTGVvb1hFbjVBaTNHRDJJb0N3bzNCZ0pZNlZZSHJHWXFZaV8?oc=5",
-      "excerpt": "Les nouveaux hôtels de Paris et d'Ile-de-France, nos bonnes adresses et dernières découvertes&nbsp;&nbsp;Sortir à Paris",
-      "cat": "ouverture",
-      "geo": "france",
-      "geo_label": "France",
-      "date": "Il y a 16h",
-      "iso_date": "2026-12-07T01:40:48+00:00",
-      "alert": false
-    },
-    {
-      "id": "ac790b1b93f821a35ed77af643325cd2",
-      "title": "Mandarin Oriental Is Opening a Luxury Resort Inside a UNESCO Geopark - Men's Journal",
-      "source": "Google News",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNa2hmWVpFU0FjZVFsaDc0ZXhmblNFN0lwVkJLYUlrbUFSN2VpY19aYlRMTFhIRkt0NnNIcExQWktEUnJkbEVCTzRGSzVTbHlRR3IzRVFndXhFTUtCcXRtZG9xdmg1TDBlWVlpUUg1ZGxNd0ZDclN6N25TYzNnRmZrcW0xYWRtdEl5U1ZfTGRNaU12OFZOMGxKTTBTYkpzeU9XdUVlekRB?oc=5",
-      "excerpt": "Mandarin Oriental Is Opening a Luxury Resort Inside a UNESCO Geopark&nbsp;&nbsp;Men's Journal",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdUVLNVk1b2NldU9hY0ZxYmdLTFJ1M0xGWVdPVUo3WDJDUXhoeFlxSEtsQU90Si01RDdlR2EtMUVheFNXdWI0MFM5aUtGSGRFSnJmbXJ5blVqVzRRSTE1MUYtVVpkbC1HQmoyaGNOaWJ4b3JBa1EyRkN3UDRkVUdUU1A4R2Y0b2RlN0JRRXdxNVpOTjhwMDlpb0hlbw?oc=5",
+      "excerpt": "Mandarin Oriental Is Opening a Luxury Resort Inside a UNESCO Geopark&nbsp;&nbsp;Yahoo",
       "cat": "concurrence",
       "geo": "international",
       "geo_label": "International",
-      "date": "Il y a 1 j",
+      "date": "Il y a 2 j",
       "iso_date": "2026-12-06T04:34:00+00:00",
-      "alert": false
-    },
-    {
-      "id": "43ffd234aa418474b3daaa42455381d0",
-      "title": "Capital One Acquired AI Travel Startup Outfit Labs: Scoop",
-      "source": "Skift",
-      "link": "https://skift.com/2026/12/05/capital-one-acquired-ai-travel-startup-outfit-labs-scoop/",
-      "excerpt": "The travel industry is waging a land grab for AI talent. Outfit Labs adds a small team to Capital One that can bolster personalized recommendations for trips and at the local level.",
-      "cat": "tendance",
-      "geo": "international",
-      "geo_label": "International",
-      "date": "Il y a 1 j",
-      "iso_date": "2026-12-05T20:14:02+00:00",
-      "alert": false
-    },
-    {
-      "id": "f876d9133a332172ada48f63246f0ced",
-      "title": "The Mandarin Oriental, Langkawi resort will open in Malaysia in 2030 with 110 suites and villas in a geopark - La Revue des Hôtels",
-      "source": "Google News",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbTdaUHNVN0ZVdkRPOXlwMWlBT1FtVTlNXzFRR043UUltMHYyNEdoNnBqTmZ1SXVhNTVLTFFXSmpwMHVURTdaQVdXLVF0UVBJOXJzM1RiN093Q1RzNWhNcFF0VGtFajI4WjFjOVhQa1R5eXhSZXBva2pwOGJkUDZnOUxZZUJyOFBjd3VYbDQzSnU?oc=5",
-      "excerpt": "The Mandarin Oriental, Langkawi resort will open in Malaysia in 2030 with 110 suites and villas in a geopark&nbsp;&nbsp;La Revue des Hôtels",
-      "cat": "concurrence",
-      "geo": "international",
-      "geo_label": "International",
-      "date": "Il y a 2 j",
-      "iso_date": "2026-12-05T15:39:50+00:00",
-      "alert": false
-    },
-    {
-      "id": "971296ddbd87981652d0685873c209b4",
-      "title": "Airline Price-Fixing Lawsuits: What to Know About ATPCO and Fares",
-      "source": "Skift",
-      "link": "https://skift.com/2026/12/04/atpco-airlines-class-action-lawsuits-explained/",
-      "excerpt": "Class action lawsuits filed in three states accuse airlines and ATPCO of rebuilding a fare-sharing arrangement that was curbed by the government in the 1990s.",
-      "cat": "tendance",
-      "geo": "international",
-      "geo_label": "International",
-      "date": "Il y a 2 j",
-      "iso_date": "2026-12-04T21:46:43+00:00",
-      "alert": false
-    },
-    {
-      "id": "2febfafec9441e4a534d060d83692183",
-      "title": "USPD Opens $50M Fund for Mandarin Oriental Grand Cayman - Yahoo Finance",
-      "source": "Google News",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObDVMQTlOdzVhSXFpcm9GMHBiRkFmazJ4VXpDTm5fdnZKUlhLeWN3Z2g2cTdyU1U5SW5pZ3FuU1ZJcEhYcDVCMmZfODctM2NMMVZqUTJ0VHVndk5URHR1X1Q5bGdtanJiWjBKMWs2bjc0YjFBMUJuZzBlekg0bTNTbTNZc3ZWZTJQcmI1NVJzUTNMS2Y5?oc=5",
-      "excerpt": "USPD Opens $50M Fund for Mandarin Oriental Grand Cayman&nbsp;&nbsp;Yahoo Finance",
-      "cat": "concurrence",
-      "geo": "international",
-      "geo_label": "International",
-      "date": "Il y a 2 j",
-      "iso_date": "2026-12-04T18:31:14+00:00",
       "alert": false
     },
     {
@@ -236,6 +223,19 @@
       "alert": false
     },
     {
+      "id": "895d9a5a6d9e6b95ada228b70287f67b",
+      "title": "Cristiano Ronaldo : le Portugais agrandit son empire et s'offre en France un hôtel quatre étoiles de 210 chambres avec piscine sur le toit - ladepeche.fr",
+      "source": "Google News",
+      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQTnZxcndMTldGak93ZjNja2prREJkUnRfQ25kbHBmbzc2Rm1ZeTFJYWhEeUpPSTJQVTRFZk9pZ0N2aWJkWEJvalRNNGZqMEFIRmJaOTNySE5kWE9WN1VibXdFMm5NUHRkU19OVjNYTERBTEFVVDhJdTUxUGYzUmQ2bTM5aEpPd19IYmRhU3p5eUJwU3hUWjlHcXljOEN2REhYamFYSDdqaDJFbTNxek14RkFfZUY4WVVzblJaaC0xS3VmOUxZdXM5d0NqWC1XZmljbVlLanhvQUp3SHp6OGxkMjQ5LWt5ZXVmMlhVQmI2V2lDUlBSME5QQ2RRYTFiZ3l4X29XakVnZC1VanM5UkIwamNR?oc=5",
+      "excerpt": "Cristiano Ronaldo : le Portugais agrandit son empire et s'offre en France un hôtel quatre étoiles de 210 chambres avec piscine sur le toit&nbsp;&nbsp;ladepeche.fr",
+      "cat": "gastronomie",
+      "geo": "france",
+      "geo_label": "France",
+      "date": "Il y a 4 j",
+      "iso_date": "2026-12-04T16:11:00+00:00",
+      "alert": false
+    },
+    {
       "id": "ee34d9fc3f2b651a7930ea7257bf9c20",
       "title": "USPD opens $50M fund to close Mandarin Oriental Cayman project - Dealroom",
       "source": "Google News",
@@ -244,7 +244,7 @@
       "cat": "concurrence",
       "geo": "international",
       "geo_label": "International",
-      "date": "Il y a 3 j",
+      "date": "Il y a 4 j",
       "iso_date": "2026-12-03T19:23:28+00:00",
       "alert": false
     },
@@ -257,7 +257,7 @@
       "cat": "concurrence",
       "geo": "international",
       "geo_label": "International",
-      "date": "Il y a 3 j",
+      "date": "Il y a 4 j",
       "iso_date": "2026-12-03T18:19:59+00:00",
       "alert": false
     },
@@ -270,7 +270,7 @@
       "cat": "concurrence",
       "geo": "international",
       "geo_label": "International",
-      "date": "Il y a 4 j",
+      "date": "Il y a 5 j",
       "iso_date": "2026-12-02T23:33:11+00:00",
       "alert": false
     },
@@ -283,7 +283,7 @@
       "cat": "tendance",
       "geo": "international",
       "geo_label": "International",
-      "date": "Il y a 5 j",
+      "date": "Il y a 6 j",
       "iso_date": "2026-12-02T12:57:00+00:00",
       "alert": false
     },
@@ -296,21 +296,8 @@
       "cat": "gastronomie",
       "geo": "france",
       "geo_label": "France",
-      "date": "Il y a 6 j",
+      "date": "01/12/2026",
       "iso_date": "2026-12-01T13:30:00+00:00",
-      "alert": true
-    },
-    {
-      "id": "2f9d4e0ac2f451d29da7af49f14edb88",
-      "title": "« Juste Vendéen & de Loire-Atlantique », une brique de lait en commun pour gagner en productivité - Les Echos",
-      "source": "Google News",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYVhBbG5pZzB1MlJqZ01kVTluUUNQb2ROWlkxLV9QMWZzeHdNMzF2aFplRzRoUjBSaU1IUlBvMWtKZXhJeHNyR2lKYW1peWpNb3ZaekZEMzJPNF9HLTB2ZUtnV1FHYW05Nk9xZGlCRVlyVVFhUWx0b1JVbTVTS3VVOGhnZjllTzQwaXQxTjNTYmx3cE9iT3UxLVd0ZFgweGVxdl9ldmdiajNlNy01c2kwZ1VIajlxM3F5dHRWOU1uOFNfWlRmbUtxSkt5cXdScnVjR19NNEdFcWxtZVRCbTgtcnJyRTdBZw?oc=5",
-      "excerpt": "« Juste Vendéen & de Loire-Atlantique », une brique de lait en commun pour gagner en productivité&nbsp;&nbsp;Les Echos",
-      "cat": "tendance",
-      "geo": "france",
-      "geo_label": "Loire-Atlantique",
-      "date": "Il y a 6 j",
-      "iso_date": "2026-12-01T10:57:21+00:00",
       "alert": true
     },
     {
@@ -325,19 +312,6 @@
       "date": "30/11/2026",
       "iso_date": "2026-11-30T05:45:00+00:00",
       "alert": false
-    },
-    {
-      "id": "33ae67c3addb74b21fd9bf262349e069",
-      "title": "Dior Parfums et Cheval Blanc Paris : quand l'hospitality devient vitrine de marque - Journal du Luxe",
-      "source": "Google News",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYUE5UkQtanI1RVlMc0JSbmNOemVvVWx6Y3ZpTW9GSk9xVmZGVnNxb2VSbFhOZktYSC1Ic00yeFNFMkJQZWNBQ01Lak5qMGF4amcwMVlPZ2N3enR2a0FhOU9YWllKeTViMTNsc0FGOUM1MXZWMk5ET2pHVmdWVmRmaE5mTDdTV044aDZrTHppakI1djdXVlVuNlJpaUI4TDZoS1VR0gGoAUFVX3lxTE1uWjFaWUVyUl9GdWxVZExCZUdOSFV6M2p2UGlialNyQ2JoQ0psOWYwcUFqNGRUSmJPMnljcGJ6YWhvTmNYWmV6MjFIRWdxamlrWWlkZXJWS3lKakdlZjhMakRzdjNoQXJoN1JCZWRSeDhqbm5QejdrOFBCOWpZYXFmdEVDekduWnlUNGxEZzU1aWFuYUp5ZVBNVTZtTmpOb0V4TU5fNi01cA?oc=5",
-      "excerpt": "Dior Parfums et Cheval Blanc Paris : quand l'hospitality devient vitrine de marque&nbsp;&nbsp;Journal du Luxe",
-      "cat": "concurrence",
-      "geo": "france",
-      "geo_label": "France",
-      "date": "30/11/2026",
-      "iso_date": "2026-11-30T05:32:02+00:00",
-      "alert": true
     },
     {
       "id": "7e7df5fdb86d61d12a0dddbbc9fc1140",
@@ -405,17 +379,30 @@
       "alert": true
     },
     {
-      "id": "a05c9ff728732d811b5f3894973ecdc6",
-      "title": "Samaritaine Cheval Blanc, palace avec vue - L'Hôtellerie Restauration",
+      "id": "cd6fce724a87458929a7e83f39dc1594",
+      "title": "Un nouvel hôtel et spa 5 étoiles va ouvrir dans le centre d’Aix-en-Provence - mesinfos",
       "source": "Google News",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUnZPOWNFelF5V0VqY2pxZXNDbGJsWXpoSU9VNVg0TXhzbXVhQ0UyXzNtM2hjMEw4TDNiNmppc1ltNmE0N1N4QlZWVzhFSUhHbzhZZjZraHVTZ3NiRWdhbnVGUFM2TXY4TG5TUkI1RHIxVldEVzNjR016Wm1waGdtZ2R5QjVwNmlOWmhKWFlwS3h6YkNO?oc=5",
-      "excerpt": "Samaritaine Cheval Blanc, palace avec vue&nbsp;&nbsp;L'Hôtellerie Restauration",
-      "cat": "concurrence",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQ0xRRE9mMXlDZUZRdTFwSjZIN3NDbE03RDVYd0JoRDg4Vjg3NGVKWTVfa3dWWlc3YlNtYzJsZVhFWlV3N2hOVzdiTC1MWUI1a0J3TC1RWm93dUtlaWl0MjdmbTIwWFlWWXh6NDZnRG9GMmZQa3phY3ZjX1ZKYlJYWllJemk4TmwydlJhX2NsVTkwWm9wamxvdG1lYUt3VlNEVnByYkNUWEVYTUxoclBEdk53QVdCQzNFNDgyVDR4MDdhbnpncG9IUQ?oc=5",
+      "excerpt": "Un nouvel hôtel et spa 5 étoiles va ouvrir dans le centre d’Aix-en-Provence&nbsp;&nbsp;mesinfos",
+      "cat": "gastronomie",
       "geo": "france",
       "geo_label": "France",
+      "date": "25/11/2026",
+      "iso_date": "2026-11-25T08:00:00+00:00",
+      "alert": false
+    },
+    {
+      "id": "624a64ce2a9a85a3283d6f1aec9a37cd",
+      "title": "Mandarin Oriental Marks Expansion Into Mexico With Riviera Maya Groundbreaking - Travel Pulse",
+      "source": "Google News",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWFFsdjJEUWdSZDFtSEh0LU81Mm5iTHFHbHZNd01nNmtWelAxaUI1REp1U3d6VVBGcl9LQ2JNcG5PUkxfZU9LYzlDeVhDVU5EX2ZrampGQ2pCUEFoV3JoSVktRTR6UFUwS3JvejNmZWFqa3JYWU42Zy1NNTVmdEQzY2ZYSVZiX21DNlU1VFhVeDh2X1o2SENVM2tMNHE1YkhOaXlaa0JmcHdyemlDTFdjWldWTWhmQUhPTU9jX2l3?oc=5",
+      "excerpt": "Mandarin Oriental Marks Expansion Into Mexico With Riviera Maya Groundbreaking&nbsp;&nbsp;Travel Pulse",
+      "cat": "concurrence",
+      "geo": "international",
+      "geo_label": "International",
       "date": "24/11/2026",
-      "iso_date": "2026-11-24T08:00:00+00:00",
-      "alert": true
+      "iso_date": "2026-11-24T18:14:00+00:00",
+      "alert": false
     },
     {
       "id": "046df92ac016973fbec2040c76921f13",
@@ -470,19 +457,6 @@
       "alert": false
     },
     {
-      "id": "1bb7f37705e20e60893c91562b23e12a",
-      "title": "Fontenille Collection : Situé à moins d’une heure de Paris, c’est au - L'Hôtellerie Restauration",
-      "source": "Google News",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQktycnRIQXh2WHZMcm14RWUyalQzVHloYzRubUk3VVFlSm5sWHFHVmhXc2tMbFZFTXVNVG1UYldTSDU4OFdDLXRVNXRHaGJJcHZ3YzFDWm81NklSN19WUmIwYkluV2RoOWNWNDJFRDdteHFtZUIwTndKN0N1anFLZDJ2Yl9jd01WY3JGeThzYS1Eay1IOV9Fc1Ffd3Q3VUU2c1BmUg?oc=5",
-      "excerpt": "Fontenille Collection : Situé à moins d’une heure de Paris, c’est au&nbsp;&nbsp;L'Hôtellerie Restauration",
-      "cat": "concurrence",
-      "geo": "france",
-      "geo_label": "France",
-      "date": "18/11/2026",
-      "iso_date": "2026-11-18T15:05:41+00:00",
-      "alert": true
-    },
-    {
       "id": "16568d87cab316e9bd019cf337f24b49",
       "title": "Black Friday 2026 à l’hôtel de luxe : jusqu’à 30 % de remise, et comment juger une offre - La Revue des Hôtels",
       "source": "Google News",
@@ -496,11 +470,11 @@
       "alert": false
     },
     {
-      "id": "849e412af928904b181e6f15452fe9e9",
-      "title": "Fontenille Collection : Avec ses façades chaulées blanches, ses - L'Hôtellerie Restauration",
+      "id": "4d2283d9561449d3e56115fb02106a34",
+      "title": "Fontenille Collection : Depuis sa première ouverture en Provence en - L'Hôtellerie Restauration",
       "source": "Google News",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbVVIUWJ5ZGFuamU3VDVPcUJnWTdFRUY1TTFYa01kbmJickR5c2Jyei1wdTZQT0w2RXNMU2FwSWtLQld2c0RVOFlhS01STzZWTFdsSXR1ZThaeGdJQkhLOGRTbk4zeU5vVlVYbVpuM051a3JsMDR4UDZSUlJFYzRjUVhOTHpBeXAzU1l2aVJwTFpqb0tpRGlITjFfQkRmVHdtejBPQw?oc=5",
-      "excerpt": "Fontenille Collection : Avec ses façades chaulées blanches, ses&nbsp;&nbsp;L'Hôtellerie Restauration",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRFNSQXM5azdYQllWRFpBZm80YW4wTV9qTnI2Q1dZWHBJaVNBa01CZTJYRk94Tjd5TUViVjFJSEtSUVd1TUUxTnZLMXlyNWdjTkNoTWptT0g1TXFJVzlxRjNGdFRXNzYyeEoxelRkV2VWQ1hOMkd5SGlldDJWNy1yaVh0d2RCaWZWREtTNk9mS05VeEMtSmNCa0ZVU2EzUVZBT1NtRHlR?oc=5",
+      "excerpt": "Fontenille Collection : Depuis sa première ouverture en Provence en&nbsp;&nbsp;L'Hôtellerie Restauration",
       "cat": "concurrence",
       "geo": "france",
       "geo_label": "France",
@@ -509,17 +483,17 @@
       "alert": true
     },
     {
-      "id": "e0344aa671e278cec98affe71672cb8c",
-      "title": "Un hôtel de luxe, 35 suites, un spa et un restaurant : ce château d'Eure-et-Loir devrait connaître une spectaculaire transformation - L’Écho Républicain",
+      "id": "1bb7f37705e20e60893c91562b23e12a",
+      "title": "Fontenille Collection : Situé à moins d’une heure de Paris, c’est au - L'Hôtellerie Restauration",
       "source": "Google News",
-      "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQNE5BTDJzYkNwQW1iZ1BQOXRQdW42akg5VzVydE9PLURVczhILVlaVWU2RHI5VlNuWHc2QjRFRmFzNGNaUVVuWUNDVDVRekFKX3RnN1lwSWlMNkF4SjVPcE1yMUpiWkZPVUx0OVVFRU85WUFwejBhNXRULS1RcTdZbzZ1U0FaQWVPekdTM0JBMmxNWHlUMGQ3TTJXQnVnQUVtWUxYalhHcHJtNWhfbXhZX2JLbzZsYjhubEFBcG83Nll0ZWdjSFE2RG0xb0JVR00xczVpTDJpRWlaV3hnNWY0UUw3UlNmZGZGbVVzZFFqcWtRSnBMNHRLUHMzTW5xYkNJazV6TWl0YTdaUnFVR2l0YmxZcDN2TlEtSlIxdzl1UG02UQ?oc=5",
-      "excerpt": "Un hôtel de luxe, 35 suites, un spa et un restaurant : ce château d'Eure-et-Loir devrait connaître une spectaculaire transformation&nbsp;&nbsp;L’Écho Républicain",
-      "cat": "gastronomie",
-      "geo": "europe",
-      "geo_label": "Val de Loire",
-      "date": "17/11/2026",
-      "iso_date": "2026-11-17T08:00:00+00:00",
-      "alert": false
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQktycnRIQXh2WHZMcm14RWUyalQzVHloYzRubUk3VVFlSm5sWHFHVmhXc2tMbFZFTXVNVG1UYldTSDU4OFdDLXRVNXRHaGJJcHZ3YzFDWm81NklSN19WUmIwYkluV2RoOWNWNDJFRDdteHFtZUIwTndKN0N1anFLZDJ2Yl9jd01WY3JGeThzYS1Eay1IOV9Fc1Ffd3Q3VUU2c1BmUg?oc=5",
+      "excerpt": "Fontenille Collection : Situé à moins d’une heure de Paris, c’est au&nbsp;&nbsp;L'Hôtellerie Restauration",
+      "cat": "concurrence",
+      "geo": "france",
+      "geo_label": "France",
+      "date": "18/11/2026",
+      "iso_date": "2026-11-18T08:00:00+00:00",
+      "alert": true
     },
     {
       "id": "92a269de98db7c95be0cbea68f3b0a65",
@@ -548,16 +522,16 @@
       "alert": true
     },
     {
-      "id": "2b90c31a969517994e8b53b839322ae7",
-      "title": "Etoiles Michelin, jeunes talents… comment le nord de la France s’impose sur la carte gastronomique - Le Soir",
+      "id": "a1faa63f31221bc926673f1671013700",
+      "title": "« Il ne reste personne » : pourquoi ce restaurant étoilé, près de Nantes, repart-il de zéro ? - Ouest-France",
       "source": "Google News",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb3RxeTQyZGtVbmhvRFdkZkpZdVhPRjdyUmV1cHVXZTZjR25jWjRGQVNZVFBrRHNHYmZzNl85NHFpZlQwcWdGTVFFWTBvVlEwQmNOZC1KS3FSdGtoRkVTYW10VzZYdDJtUTRYVWEzYWxSLWpzd3RodWFpVnh2bzlCa3ZSakE5VzItcU5pWGRPcFJmZktzNGVuWmlyZmlxSXlDa1VjdHBXRl9CVkh2SzVVLVVERVdtRXJkU2x3U1Y4NS0?oc=5",
-      "excerpt": "Etoiles Michelin, jeunes talents… comment le nord de la France s’impose sur la carte gastronomique&nbsp;&nbsp;Le Soir",
+      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNbnlmS2pjM3FkeWFHMzllbUhzNWJnRlBrY3I1YUtTVlV0YzFNUGxlZkpudFpTSFZRdUNZb2t6a3lMQnMycXJLOEY0X2ZVMGZOckUyenZpZ2VCNnJaVjhXU3R5NkRxcFdXcWRMMnRPZlM5bnFGUEE0TWNrWU1IZ2Z5QWJhc2NwQXluQjJJQmQ1ekZEQk9MYzFLNFUtYjFkUjRNXzEzbVcyMVZxM0J2N2dsX3VBR3A3SENwQU5SSTlaWHUtNzNkZWJ0ZElVMDNLbWhwbG04aHJMRC1VZnhpZnd2djlhZDBSN0xhYlVJZWg1Nkx1a3ZpUElCYVpVUm1nYk1ZYXB5NG9PSThWazBu?oc=5",
+      "excerpt": "« Il ne reste personne » : pourquoi ce restaurant étoilé, près de Nantes, repart-il de zéro ?&nbsp;&nbsp;Ouest-France",
       "cat": "gastronomie",
       "geo": "france",
-      "geo_label": "France",
-      "date": "13/11/2026",
-      "iso_date": "2026-11-13T08:00:00+00:00",
+      "geo_label": "Anjou / Nantes",
+      "date": "10/11/2026",
+      "iso_date": "2026-11-10T08:00:00+00:00",
       "alert": true
     },
     {
@@ -574,19 +548,6 @@
       "alert": true
     },
     {
-      "id": "a5b1edb76c32ed02be4d2b6cda3d2737",
-      "title": "Aix-en-Provence : l’hôtel des Carmes lèvera le rideau en mars 2027 - mesinfos",
-      "source": "Google News",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRE13cmJKek8wdjUzeHFVQ3NZMnVjMVhoWk5UUDMxQW5pSG80SlRYMmZuRHNDNTc2dWVPRjZTcF9lWGtCRV93NklCWlBVVXVMa0F5YmUyWFpxaHNJaVZ1bE5Gb2wzYk5ScnFUYzd1QW5fNm9mV0dYSUFwTFBxcVFYV2FUZWZnZ1hvZ0tLdExwQzZneHo3ZnZUSVlmVU90X1FOWmFTRENwaXp5MTlid25pNTVOaGJUcmZ2NWc?oc=5",
-      "excerpt": "Aix-en-Provence : l’hôtel des Carmes lèvera le rideau en mars 2027&nbsp;&nbsp;mesinfos",
-      "cat": "tendance",
-      "geo": "france",
-      "geo_label": "France",
-      "date": "09/11/2026",
-      "iso_date": "2026-11-09T08:00:00+00:00",
-      "alert": false
-    },
-    {
       "id": "e3c9a74622b11476f787b76b3e556bc2",
       "title": "Taux d'occupation dans l'hôtellerie - Loire-Atlantique - Insee",
       "source": "Google News",
@@ -597,19 +558,6 @@
       "geo_label": "Loire-Atlantique",
       "date": "06/11/2026",
       "iso_date": "2026-11-06T08:00:00+00:00",
-      "alert": true
-    },
-    {
-      "id": "89bbcdd444b994363f52a62da4bcf9c8",
-      "title": "Guide Michelin 2027 – le rendez-vous des étoilés 2027 à Lyon - Food & Sens",
-      "source": "Google News",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVWRLSk9lbGRfbFZIcG1paDR0ckVDdDNsLXFzQnRLaVFPNHJ5V3NsU25yYkllYVJZSF9zY3hkclhYWEgwTmZud0VkMEhMVE96akxDNnVUZHFpb3M1N2lLc1FmYTdrb2FlUlhhSVRrYU5KTUV4Zk41UlNaNEdSQzFEQ1hRUUhPV0I0ampQZFp4Tkttd3NWeWQ3cGM3bVZBNVpuMkd1aDl3NmwyOEk?oc=5",
-      "excerpt": "Guide Michelin 2027 – le rendez-vous des étoilés 2027 à Lyon&nbsp;&nbsp;Food & Sens",
-      "cat": "gastronomie",
-      "geo": "france",
-      "geo_label": "France",
-      "date": "01/11/2026",
-      "iso_date": "2026-11-01T07:00:00+00:00",
       "alert": true
     },
     {
@@ -624,32 +572,6 @@
       "date": "30/10/2026",
       "iso_date": "2026-10-30T07:00:00+00:00",
       "alert": true
-    },
-    {
-      "id": "6eb02d0d3dcf7568cc5017bb1177c74e",
-      "title": "Séoul accueille une nouvelle référence de l’hôtellerie de luxe - Team France Export",
-      "source": "Google News",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbDRVZU94NFV6ajdEd2x6SjhRR2M5Yi0xTlVYSHF5M29XSGZ0cGo4djdPMTYtT0QxQkFhR2F0OElxNmhhOHhpbXIyRFI5VDJzNFVaZmdSSFd6ZlBhQ3pzdkZpbGxraldiZmRoeUxBc0NLUkY0eEFQNk05emlQN25KTHJnd2lqT19rSTRaLWxQRWlENHFYTzNySm1UQmdZMHowYi1WNjh2X0xmMy1GbEVnaGlRYnIxYUdEd0I1Vk5PRFhtRE0?oc=5",
-      "excerpt": "Séoul accueille une nouvelle référence de l’hôtellerie de luxe&nbsp;&nbsp;Team France Export",
-      "cat": "tendance",
-      "geo": "france",
-      "geo_label": "France",
-      "date": "28/10/2026",
-      "iso_date": "2026-10-28T07:00:00+00:00",
-      "alert": false
-    },
-    {
-      "id": "5300aab90d4c21cca465b20de9379b1a",
-      "title": "Vue sur l'océan, piscine et spa : un nouvel hôtel-restaurant quatre étoiles a ouvert sur le front de mer de La Baule - Actu.fr",
-      "source": "Google News",
-      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPdmZKS3JNZzdkUFVQUnFNRVNrSnl0Q1dSNXhnRGNZa1p6bmpWQmZ1X0xjaVh1M01pMEFjOEhnczRWeGE5cC1aVUdIV2JoYU1fQ0cxRC1RdkZXX044b0xuczJKUUhYYjFLLTRFRHV5M1hRUVNxYWRyZERJWVozWGJLT0ViRFJiaENTU1J3ZEx0bE52Xzc4Qlo1TWNHcG5iR1ZOVUkzYkgwN1k3WG4xMUlDTW5NYkFOdkhFZTByRU9ZU0FEX2RLMTcyWGZsT1NOQXh1N2o0Z09oWm9ZZlBKOENfdDRXMFJLR0NyRE03ZWR0RG4xeDB2VWlFOXp0bW43bXZScGZKUHJpeXN4NzJFbk1xcXVB?oc=5",
-      "excerpt": "Vue sur l'océan, piscine et spa : un nouvel hôtel-restaurant quatre étoiles a ouvert sur le front de mer de La Baule&nbsp;&nbsp;Actu.fr",
-      "cat": "gastronomie",
-      "geo": "france",
-      "geo_label": "Loire-Atlantique",
-      "date": "24/10/2026",
-      "iso_date": "2026-10-24T07:00:00+00:00",
-      "alert": false
     },
     {
       "id": "cffbfa2189f0e5a495f25dc49aa81bb0",
@@ -756,19 +678,6 @@
       "alert": false
     },
     {
-      "id": "4a4973121aa1a2cad7448096631a84c7",
-      "title": "MOF Cuisine : enquête sur le trouble col bleu-blanc-rouge - Bouillantes",
-      "source": "Google News",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNM0pGMVNCbXE2OUNTLTJZWWNRY2JpR3BmTjV5bjBqSjVkSmlSV2FNc1FGX1oyWHUxVVd2Y3R0MTY5eHFZV0ZIWV9Jdk5OWWNQNHV5d0szbTN4cWlkZVVFTW05dlRIVmRDV3hnMkU1UjROVFhKcVU0ZlVlbzdJQzdTb2d4S0dOTGM?oc=5",
-      "excerpt": "MOF Cuisine : enquête sur le trouble col bleu-blanc-rouge&nbsp;&nbsp;Bouillantes",
-      "cat": "gastronomie",
-      "geo": "france",
-      "geo_label": "France",
-      "date": "05/10/2026",
-      "iso_date": "2026-10-05T07:00:00+00:00",
-      "alert": false
-    },
-    {
       "id": "fda1ba0d2c087edde86ceeddfd521bf0",
       "title": "INFO OUEST-FRANCE. Sur le front de mer à Saint-Nazaire, un hôtel quatre étoiles en projet - Ouest-France",
       "source": "Google News",
@@ -860,6 +769,19 @@
       "alert": false
     },
     {
+      "id": "428d9fbee4b501f620758421cffb4230",
+      "title": "Piscine, spa dans la roche, rooftop : visite du Relais d’Amboise, le nouvel hôtel de luxe qui sublime les bords de Loire - lanouvellerepublique.fr",
+      "source": "Google News",
+      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPc1h0YmRzdFVVMFhHZjNVMGNKWWVET253T0JaRkNIcnpYaE1RdGR3WUgwNDh1YmdaNUZSWVotaC11NHRueFpfSlU1U3VYNVJzZEhmWFhXZlpyMzkxeVVubUxiY2ZLYU9JNklvWmJ4MV9Kb1FYOVRXNzJzb0w0XzNrTmloenZFZFBmeU1xSFI5SEN3YVBmTGwxVGh2UlRESGRaNTJXVWRZeG12V2NLX0lIb0k1UmZuQ1daY2lrSGltdzhSYms4ZHpXeVdDdzRkblJxaDBfRjc3Q213OUZHMzU1SjhpaVRsTDZud1NacFRFbS1zekl1RFA2MzJNUG1kRDZmeUNQWkhpNHVqOFU3dG9PVmpZdGdFQlByQ2FIMQ?oc=5",
+      "excerpt": "Piscine, spa dans la roche, rooftop : visite du Relais d’Amboise, le nouvel hôtel de luxe qui sublime les bords de Loire&nbsp;&nbsp;lanouvellerepublique.fr",
+      "cat": "tendance",
+      "geo": "europe",
+      "geo_label": "Val de Loire",
+      "date": "24/09/2026",
+      "iso_date": "2026-09-24T07:00:00+00:00",
+      "alert": false
+    },
+    {
       "id": "b83a49ba9102a75487479aeaa67dcf28",
       "title": "Airelles reprend Le Guanahani, plus grand hôtel de Saint-Barthélemy - Hospitality ON",
       "source": "Google News",
@@ -899,6 +821,19 @@
       "alert": false
     },
     {
+      "id": "56798a715d2b4682516e6282894d36f5",
+      "title": "Vendée : cinq hôtels où prendre le large avant l’automne - Le Figaro",
+      "source": "Google News",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSmQ2Z0lNVUFicHJkeFZfYVA5Sm9udmtNQ0RTSXF5eUoyOG56bFlEbVRDM3pLZFVRYzdzNzhRQ2gyaElTaTc3ZUczYUtfa3hBZkVzbWUydndyTEZIbEpIdTYyVHVyQ2tOVzZFUUVnSGFBbWF2OWdFdG5xM25yS093a1NwWFdLQzZBLWdaVDR3ODJZbDczbkxDNTJ1Nmw0U3JQXzdKbw?oc=5",
+      "excerpt": "Vendée : cinq hôtels où prendre le large avant l’automne&nbsp;&nbsp;Le Figaro",
+      "cat": "tendance",
+      "geo": "france",
+      "geo_label": "Vendée",
+      "date": "16/09/2026",
+      "iso_date": "2026-09-16T07:00:00+00:00",
+      "alert": false
+    },
+    {
       "id": "ad6a11785b2f3228563459faffdabf7e",
       "title": "Les plus beaux hôtels proches des châteaux de la Loire - ELLE",
       "source": "Google News",
@@ -925,19 +860,6 @@
       "alert": false
     },
     {
-      "id": "6267cd9f59463ebf6b1a512c34731fca",
-      "title": "Ce chef d’un restaurant étoilé imaginera des menus servis dans les cantines des lycées, cette année, en Pays de la Loire - Ouest-France",
-      "source": "Google News",
-      "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNaEVPNktsbndtSjdoX29XS3NVd01Fa001NHJDWmx1TXJ3NVVuVEdwWlBaOWpuZFhVMGxkNHRjbUNDTmRDbHg0VHA3Ulh4NEVhVVdUUmRDZ0p6RDlqUzF4UDZnN0liWXpZVkYwRXFUQlJWempwZXdjdzVwZkRQTGxOOVhydmFMYmFKNC12QnpYZ2xiaU5DOVlEWVhrbndPN2c1Y09rUU5nQThabWVsLXJUNmJ3QVd1NUhuX2dCTVBZbW9fWE1GVF94ZFRyTVdhTUlocG52VU1SOGVjSzRrbjlBa1h1TEZTcDhveHZXZ0I5c0VwaTlhYk1JR1k0dm85b3hLZl9EUFV2ZDFNTVRMay0wYUZfaG5XQUJDZHotek9TMlhJWl9rUTE1ZzFn?oc=5",
-      "excerpt": "Ce chef d’un restaurant étoilé imaginera des menus servis dans les cantines des lycées, cette année, en Pays de la Loire&nbsp;&nbsp;Ouest-France",
-      "cat": "gastronomie",
-      "geo": "france",
-      "geo_label": "Anjou / Nantes",
-      "date": "31/08/2026",
-      "iso_date": "2026-08-31T07:00:00+00:00",
-      "alert": true
-    },
-    {
       "id": "e45191f38f62dd9efd2c753d7b57fc50",
       "title": "Dans cette ville de Loire-Atlantique, la gérante fait de la résistance à la barre de son « petit hôtel » - Ouest-France",
       "source": "Google News",
@@ -948,6 +870,19 @@
       "geo_label": "Loire-Atlantique",
       "date": "30/08/2026",
       "iso_date": "2026-08-30T07:00:00+00:00",
+      "alert": true
+    },
+    {
+      "id": "b03cb471948885a0173c2b3659359d9c",
+      "title": "Dreux : l'hôtel-restaurant le Cheval Blanc doit être vendu malgré son succès - L’Écho Républicain",
+      "source": "Google News",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORlNtODUwMEVkSlFVbTVORDBWN0JPT1VNQ3NJR2lmaTBMMnFmLVo5ODNmVkw4cUFxYkFheTlyVUNKS1YtRC1aYnJYWC1tbTNINlg0M05DLWY3eTQybV9IbHVhWVFyQVp4QW5yMWN6c3QzSkN0azVVV29HM3JpMWhXSjhOLV93TEZ1d1I1RWdRbWRjTWFFS0tkaUVKTnVmblFCa2Q5WnM4ZUlhQWZwNnNDWmpqQmNkZE50dGtWRFhheDVBdzNFX3Nzbi1rZ1hyWjUzTDM1Rkt3?oc=5",
+      "excerpt": "Dreux : l'hôtel-restaurant le Cheval Blanc doit être vendu malgré son succès&nbsp;&nbsp;L’Écho Républicain",
+      "cat": "concurrence",
+      "geo": "france",
+      "geo_label": "France",
+      "date": "24/08/2026",
+      "iso_date": "2026-08-24T07:00:00+00:00",
       "alert": true
     },
     {
@@ -964,6 +899,19 @@
       "alert": false
     },
     {
+      "id": "2c69ccb998b7e85f617eb79e9837b7db",
+      "title": "State of luxury: how hotels are evolving into galleries, wellness labs and private clubs - the50.com",
+      "source": "Google News",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE02T0tuSXNPaHJMN05vZ01VY056MHAxT2E2VEtGSzhLT2UtVHlUeElsQUtHNUh3NXhPTUZ1S0VIX3lXOHNaX25lOW5POWszc3VxWGMxNFpqSHZEbEdsUmRvLVdRcG1Cb3ZzbEkxdndhZnkyQQ?oc=5",
+      "excerpt": "State of luxury: how hotels are evolving into galleries, wellness labs and private clubs&nbsp;&nbsp;the50.com",
+      "cat": "tendance",
+      "geo": "international",
+      "geo_label": "International",
+      "date": "19/08/2026",
+      "iso_date": "2026-08-19T07:00:00+00:00",
+      "alert": false
+    },
+    {
       "id": "4410155296dc2bc1a7eed4daa12519f5",
       "title": "5 ans après son ouverture, l’hôtel Cheval Blanc, propriété du milliardaire Bernard Arnault, obtient un précieux label réservé aux établissements d’exception - Purepeople",
       "source": "Google News",
@@ -975,6 +923,19 @@
       "date": "18/08/2026",
       "iso_date": "2026-08-18T07:00:00+00:00",
       "alert": true
+    },
+    {
+      "id": "57fe0167673665ff5dc73cc6d42e3e02",
+      "title": "Cet hôtel de luxe des Deux-Sèvres est en redressement judiciaire : six des onze salariés en arrêt maladie - Ouest-France",
+      "source": "Google News",
+      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQSFpnME52Ny1BRnNjVXhmQTNhN2FuN1NfUlRpRENVTGttWWszTy1wR3VJU2RGWUxzdnFIYnZBaW1qWWhtNTRHLWZGYnBYLVRqU0VSaW4zeFNYYURfYjdtdFVqTUVJT3BQNmhwZ0hkeVJ0bHRtVWptMGFDU0N0OUVWLTgzTE91TlhtZjZVLUR5RmZSWXFUczUyODJzd2hXZVY4LUZRNmptbm12Q1p3ZVllMlFONXZWQ0ttclAySFh1ZEdJemdBU2pvVk11TERPTGtrMmRPb2FCNFhYeUlqb0Rzc2UtRmY3RURjRERVSURXSkxKb2d4d3laUkxaTzdua0xKQ0pwNEdCeXpnRVVrMVNFcTA0YlY4b29ydkktbQ?oc=5",
+      "excerpt": "Cet hôtel de luxe des Deux-Sèvres est en redressement judiciaire : six des onze salariés en arrêt maladie&nbsp;&nbsp;Ouest-France",
+      "cat": "innovation",
+      "geo": "europe",
+      "geo_label": "Val de Loire",
+      "date": "13/08/2026",
+      "iso_date": "2026-08-13T07:00:00+00:00",
+      "alert": false
     },
     {
       "id": "6031dde8a85330e8172c667691397de7",
@@ -1081,37 +1042,11 @@
       "alert": true
     },
     {
-      "id": "4284d5c47f0121377c2f876d0d7edc68",
-      "title": "Le ministre du Tourisme Serge Papin en Vendée ce jeudi 23 juillet 2026 - Ouest-France",
-      "source": "Google News",
-      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRzF5VHowNjEySnlYUFBPeUpCaElEdld4ZDFOd1NmNkpfNkxhNVZRbWZ3SS1BSHo2MmJ6bVUtUlpSMUxaY2sxNGY4SEZLYXRwYTBoYmFVY1ExMUVNS0RzUjc0eTVvN1R0U2E5Zy0tejU0SEVIX0lDclBySkVqVE9fTUd4ZHRpV2x3RnlxUTlESGd3MDhlQV9keEZxcmhrR2xWY29oeXZYZTZSUHpHeHlPb1IzbGM4T29pNklZb2hUSDdVSC1YVFFMbzctQXFkeXNBREtVcGN4MzJNZFRH?oc=5",
-      "excerpt": "Le ministre du Tourisme Serge Papin en Vendée ce jeudi 23 juillet 2026&nbsp;&nbsp;Ouest-France",
-      "cat": "tendance",
-      "geo": "france",
-      "geo_label": "Vendée",
-      "date": "22/07/2026",
-      "iso_date": "2026-07-22T07:00:00+00:00",
-      "alert": false
-    },
-    {
       "id": "e7287867f9768e09a794a3a2612fb42c",
       "title": "Loire-Atlantique : trois chantiers structurants dans les quartiers Hôtel-de-Ville et Château, à Rezé - Le Moniteur",
       "source": "Google News",
       "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQb2M4MEstWkFNMU5WUUlXSWNhR0hpN0gzRTkyM1ZRRzZXbGFhdWxtbzlGaUVRUnVnRFlFdXpqeW5Ec0FiczFYRi1yUlJVWVNRSVd3NXJzUmprUHJlbVFqSjVPcWxaOHFrNXZSM2xpWnJrREVNTlZydE51VE14WGxxZjZiTGVsaV9PSlNtZGp2UlJHUVQtTlpPMmY5SU1PMjByZnRDUmJfOURlNjJ1U1p2YXE1d1NTNjhybElrNWlYX2VfcWRfdGo1V25oc3pQTTVDcWxsSzg2WDlrWjR2RDJldmZEaHhkbGwySjVIbjVITGFuanEzcEZBR2hyWk1hamhvNTlGcHYzM1dFZVNRZGJnVGRjNmNCTkFi?oc=5",
       "excerpt": "Loire-Atlantique : trois chantiers structurants dans les quartiers Hôtel-de-Ville et Château, à Rezé&nbsp;&nbsp;Le Moniteur",
-      "cat": "tendance",
-      "geo": "france",
-      "geo_label": "Loire-Atlantique",
-      "date": "22/07/2026",
-      "iso_date": "2026-07-22T07:00:00+00:00",
-      "alert": true
-    },
-    {
-      "id": "77977bf1417c66a128cb621eeb4e8413",
-      "title": "L’hébergement d’urgence en Loire-Atlantique - Les services de l'État en Loire-Atlantique",
-      "source": "Google News",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPOHRVRFNZSl9KeFRxdmVsb1ktSnR3TDBCZDNKNWFielBLVi1NQXEwUzlZdXVoS2NQRURVV3lGTGpCOEJZamxkV0QyZHN5ZDB6QURCaUp3NmpIRnBZRHFqTUFZWTlJQmNPTTgxVzJIQ0VkLWhHRjF1MGJUUV9TQ0s1cnVGeERlcTRNa21XdEo4bU5ic0dwbjJpakxJZHJ1enFkeFotQzF6RmFvc3ZqWWFzZmRIaEVTWWY2OHNWbEpXZkMzcjY3R1FmU2NiSGlNQnZCQ3dJZlhuclNGeDRFSkx1cXB6LXA4cGhPWWFn?oc=5",
-      "excerpt": "L’hébergement d’urgence en Loire-Atlantique&nbsp;&nbsp;Les services de l'État en Loire-Atlantique",
       "cat": "tendance",
       "geo": "france",
       "geo_label": "Loire-Atlantique",
@@ -1289,19 +1224,6 @@
       "alert": false
     },
     {
-      "id": "648fe95d5662cd5b1e8e50d35af89d32",
-      "title": "Thaïlande : Healing is the new luxury - Luxe Infinity",
-      "source": "Google News",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUkpBU1JvQjRINHFmdy1va3FtVDZfNlVBWERva2g3LUZGdUhjMDdfZWppcldLUHd0QVJfY1lIaUVLcVZzNVpuV1Q3NVptLW10MUMwQkVGNjY2Ul9NdzQ0bWJjU2RXOFlrVEdmdWFjZFd2dk15N3J3SlFxYkFmZGFsWW1wd2tmWmRYRUtj?oc=5",
-      "excerpt": "Thaïlande : Healing is the new luxury&nbsp;&nbsp;Luxe Infinity",
-      "cat": "tendance",
-      "geo": "france",
-      "geo_label": "France",
-      "date": "24/06/2026",
-      "iso_date": "2026-06-24T07:00:00+00:00",
-      "alert": false
-    },
-    {
       "id": "c72c8bacd7eed60b4f35533c543a6f70",
       "title": "PARIS : Hôtellerie - Fontenille Collection célèbre ses 10 ans et accélère son expansion - Presse Agence",
       "source": "Google News",
@@ -1312,6 +1234,19 @@
       "geo_label": "France",
       "date": "23/06/2026",
       "iso_date": "2026-06-23T07:00:00+00:00",
+      "alert": true
+    },
+    {
+      "id": "ed7017786729e7855f93ef62314feee0",
+      "title": "L’Imperial Treasure est le seul restaurant de cuisine chinoise étoilé Michelin en France - Les Nouvelles Gastronomiques",
+      "source": "Google News",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdkpuZ0RMMlkwVmFVOUJfbnp6aGo3UWctYklOQ2I1MzEyaE4tRlpvWl9ac1BMOU44NjM2ZmtieDFQUlZpUm44Vm5rUWQtOG1MTExsXzFpRXQ1NmhlRC00czAwZFh1NzQ2NXNHUk01QWU4R2NlRFU5WEtsMzR6Q1l1YWtRLVZqOEhHMVFhNUJ1SGxweTQwZ01SUXlfU2RHZzNoZW9SdkR3?oc=5",
+      "excerpt": "L’Imperial Treasure est le seul restaurant de cuisine chinoise étoilé Michelin en France&nbsp;&nbsp;Les Nouvelles Gastronomiques",
+      "cat": "gastronomie",
+      "geo": "france",
+      "geo_label": "France",
+      "date": "16/06/2026",
+      "iso_date": "2026-06-16T07:00:00+00:00",
       "alert": true
     },
     {
@@ -1354,6 +1289,19 @@
       "alert": false
     },
     {
+      "id": "b3c69fba82cecdefab4442e4cd0e775b",
+      "title": "Les retombées économiques du tourisme sont évaluées à 3,3 milliards d'euros en Loire-Atlantique - Le Journal des Entreprises",
+      "source": "Google News",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOOGtQMlRTeXFoY016b1FjTkZ1Vll0UWRvcjBqSzA1czlFazViblJmSEV0ZGpPSjQ2SERBVXBjZGZuVFpxOENjNzBKbGtPS1BDMF9xaVRiMFpLUXdvVUNLckxWS3Bka1h3eUtHLXJLV0RZaGJrRFItYUNVVG1vVWxEeVo5VkpvX2lSQXJkQkl6ZmlidE9kSG9WTWctb3ozWEd1ZHJXNHRiX1RXbWVzaVdQSElsZ0VKZjRCMC1YbFVLQzQ0X2lFZnFGdGVNVnFQWkpMZVNYcW9VRmlERGNQS09WSw?oc=5",
+      "excerpt": "Les retombées économiques du tourisme sont évaluées à 3,3 milliards d'euros en Loire-Atlantique&nbsp;&nbsp;Le Journal des Entreprises",
+      "cat": "innovation",
+      "geo": "france",
+      "geo_label": "Loire-Atlantique",
+      "date": "05/06/2026",
+      "iso_date": "2026-06-05T07:00:00+00:00",
+      "alert": true
+    },
+    {
       "id": "c2a18c84cd515c337f9ba503ab94a155",
       "title": "Le Château du Portereau, un nouveau lieu de réception aux portes de Nantes - INfluencia",
       "source": "Google News",
@@ -1378,6 +1326,19 @@
       "date": "02/06/2026",
       "iso_date": "2026-06-02T07:00:00+00:00",
       "alert": false
+    },
+    {
+      "id": "af53068009a3441da48e7fe3e42b8493",
+      "title": "Le Cheval Blanc Paris rejoint les palaces officiels - Sortir à Paris",
+      "source": "Google News",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaG9fMkxRMlNCYmhoNnBLUTlNcTlnclVTNElBUXBENHRCMUc4NDFTSVpINFM3djdqUjBHTnRldnZza1VZN2drZm1IS0N4MkY5NmZ6ZlV5cE1XeHFoTUJQQVF6TTE0Tm56b0FoZjROYzVOYlZTcl9XSDc4QUJVLWFHTkVCbldsbGhUN3c3aGtxMU9tTEYxM1h1cUxSVFpIaHRvVVFucl8tbS1VOXhscWNKX3IxQ2kyVm9jVWpr?oc=5",
+      "excerpt": "Le Cheval Blanc Paris rejoint les palaces officiels&nbsp;&nbsp;Sortir à Paris",
+      "cat": "concurrence",
+      "geo": "france",
+      "geo_label": "France",
+      "date": "02/06/2026",
+      "iso_date": "2026-06-02T07:00:00+00:00",
+      "alert": true
     },
     {
       "id": "50691031294f7fab859907fe65f1e119",
@@ -1510,6 +1471,19 @@
       "alert": true
     },
     {
+      "id": "fb0c715e1feb2532c6793cfd2bf61da2",
+      "title": "Loire-Atlantique : Cet hôtel offre à ses clients une ristourne d’un euro par millimètre de pluie - 20 Minutes",
+      "source": "Google News",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUHJIZ29kWXRmRzFNa0lzVzlMV2JnODZpTXlVc0RIT3RhdmhTQTByN210a3BpTVdkMTdSRW52eHVnLUxVVTB3UWhMNGlja011T1RjOWFoa2ZLdzJ4dUVCNUloZDdEVWJ5UzFDWGNSalZGa251WmExZDh3UFVqYTRvWHN4STdkUWhQajhzM3F0OVpHR1ZldmQ4S2JoMTVodUFmOWtLNnB3TWhacGpTaG1MejRmZWxtaUxZTVE?oc=5",
+      "excerpt": "Loire-Atlantique : Cet hôtel offre à ses clients une ristourne d’un euro par millimètre de pluie&nbsp;&nbsp;20 Minutes",
+      "cat": "tendance",
+      "geo": "france",
+      "geo_label": "Loire-Atlantique",
+      "date": "13/04/2026",
+      "iso_date": "2026-04-13T07:00:00+00:00",
+      "alert": true
+    },
+    {
       "id": "d7911b477259c5da182002b17d9fac45",
       "title": "Nantes : 5 hôtels de charme pour un week‑end entre château et Graslin - Le Figaro",
       "source": "Google News",
@@ -1520,6 +1494,19 @@
       "geo_label": "Loire-Atlantique",
       "date": "08/04/2026",
       "iso_date": "2026-04-08T07:00:00+00:00",
+      "alert": true
+    },
+    {
+      "id": "0bea66723bfda260b438842118e52022",
+      "title": "Loire-Atlantique : cet hôtel vous rembourse... s'il pleut - Bonjour - TF1+",
+      "source": "Google News",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLTFlNUg0OGpSY0xGWmYweWlIWWpKWVpqNTR6UWptS3BpSnFqWklTOVZzQThZNDBQbERJMm0xNEN2RFJJMlVDdDBzRU82M3R0ckhHY2xiRWNxVTZ5WGw5alNmeTdpWGU1ald5WGhvMUR2bjJVUjRleFh6RjhjMmJXS0tpSHJKVW5UUUFzT0I1T2tfZGxTNlR5QUhiSUtfRVJESkYya0hOaExaMm5uMWJtVS01VHVyT3FpRGQw?oc=5",
+      "excerpt": "Loire-Atlantique : cet hôtel vous rembourse... s'il pleut - Bonjour&nbsp;&nbsp;TF1+",
+      "cat": "tendance",
+      "geo": "france",
+      "geo_label": "Loire-Atlantique",
+      "date": "02/04/2026",
+      "iso_date": "2026-04-02T07:00:00+00:00",
       "alert": true
     },
     {
@@ -1536,19 +1523,6 @@
       "alert": false
     },
     {
-      "id": "08db894cdcb9d92c138ae2aefd28bb64",
-      "title": "Val de Loire : les plus beaux hôtels de la région - YONDER",
-      "source": "Google News",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUl9EbTZOd3BlYndNWXJ3M2ZHSlVFSUNScVZEVm5DUkZfR2psRUNXdVpNaXRUWGgycEVFRjY5NXpPV0ROamxUYkhJUEVQb1Rxb0g2REpMU1Q0TGRXbDY4YkdVQi1DTUM0cHkwblA2U2dUdHp0V1ZZd0wwbzJUbkE3dHRQc0p3bEdNZU80cGtiZGpJN3dyWEFXYXdaTVpPRXM?oc=5",
-      "excerpt": "Val de Loire : les plus beaux hôtels de la région&nbsp;&nbsp;YONDER",
-      "cat": "tendance",
-      "geo": "europe",
-      "geo_label": "Val de Loire",
-      "date": "28/03/2026",
-      "iso_date": "2026-03-28T07:00:00+00:00",
-      "alert": false
-    },
-    {
       "id": "dd1a5de0fc53945f92445bee02218eba",
       "title": "Fontenille, la collection qui réinvente l’hôtellerie française - Le Figaro",
       "source": "Google News",
@@ -1559,6 +1533,32 @@
       "geo_label": "France",
       "date": "27/03/2026",
       "iso_date": "2026-03-27T07:00:00+00:00",
+      "alert": true
+    },
+    {
+      "id": "1bc49f99435cd95f039b776695c6441b",
+      "title": "Les plus beaux hôtels près des Châteaux de la Loire - YONDER",
+      "source": "Google News",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVEJTM25aUnJ2U1hrZWJueGZoaDZoVEk0MFJwbGpJenAyVF9WOHl0REs0QnJoY2NqeGh1RzNMVmFzVFUwam45VWRkd1F5V3JDc2Z2elhVeTc3MnBKOTNjOUx2RWFuQmoyNkZWd3dxXzFUdk8tc0tXV0l3MDFQeDhLN2V6RVpNVG5EeUVheDM5VVJkS3FNQy1FQg?oc=5",
+      "excerpt": "Les plus beaux hôtels près des Châteaux de la Loire&nbsp;&nbsp;YONDER",
+      "cat": "tendance",
+      "geo": "france",
+      "geo_label": "Pays de la Loire",
+      "date": "19/03/2026",
+      "iso_date": "2026-03-19T07:00:00+00:00",
+      "alert": false
+    },
+    {
+      "id": "c840ac5ed6c983d9cb252453d6be149d",
+      "title": "Guide MICHELIN France 2026 : la scène gastronomique parisienne - MICHELIN Guide",
+      "source": "Google News",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOT1ZSM2pyTE4xSklUQlJQZW9CSElVMmpCWDlfVkVFa1pQdkVDVkd3MXlUTV9yQTBmdTRTWHk2NGZXTU9DNkx2TGhmaXVaUUd1X09JT0pZdnRrSWxBZHRuOFd1VmVHUHphY0YtSENqZ2Q5VzNUWXpvX1BvbnJOY0pqcHpzLWtpUkZyaldZNmdMME0zdlhfSDhFR2dweGpmb01OSnBYVWdsSG03WnU3eUg3ZGRoMHVIR2w0aklMeWhUTQ?oc=5",
+      "excerpt": "Guide MICHELIN France 2026 : la scène gastronomique parisienne&nbsp;&nbsp;MICHELIN Guide",
+      "cat": "gastronomie",
+      "geo": "france",
+      "geo_label": "France",
+      "date": "16/03/2026",
+      "iso_date": "2026-03-16T07:00:00+00:00",
       "alert": true
     }
   ]

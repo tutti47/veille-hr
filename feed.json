@@ -1,30 +1,17 @@
 {
-  "updated": "2026-12-23T12:50:44.690164+00:00",
+  "updated": "2026-12-24T12:55:09.652426+00:00",
   "items": [
     {
-      "id": "07dcc992040c855cae1f56af263b5655",
-      "title": "Fairmont Dallas: the Pyramid grows its herbs on the roof - La Revue des Hôtels",
-      "source": "Google News",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTzZUNmtVNXkzN0RLVnRKS1hYal8xWHBoaGUyeWNkTW1pbVR1ZkpmZ0lIbkttNDlaUElVcUpkdERIOEJ3LWFDNGk5M29GZkdlMFZXNUotdzBfQV9UbGgyZXVSMlkxOU45OGk3V0RKbDJ2Z2c5LTZpUktYaWQzcU44YWhkQ3llcnFD?oc=5",
-      "excerpt": "Fairmont Dallas: the Pyramid grows its herbs on the roof&nbsp;&nbsp;La Revue des Hôtels",
-      "cat": "tendance",
+      "id": "49ec4595dc9827d1d67265d3d6e8a380",
+      "title": "The Future Luxury Flagship: the Relationship Between Guest and Host",
+      "source": "Skift",
+      "link": "https://skift.com/2026/12/24/the-future-luxury-flagship-the-relationship-between-guest-and-host/",
+      "excerpt": "Luxury travel businesses invest heavily in acquiring and retaining high-value guests. There’s a largely untapped commercial opportunity in extending those relationships beyond the experiences they provide themselves.",
+      "cat": "innovation",
       "geo": "international",
       "geo_label": "International",
-      "date": "Il y a 3h",
-      "iso_date": "2026-12-23T09:08:51+00:00",
-      "alert": false
-    },
-    {
-      "id": "db232882394b601d10f35bf468973f74",
-      "title": "Mandarin Oriental Gellert Budapest | 143 Rooms, Restored 1918 Landmark, Reopening Date Update - stupidDOPE",
-      "source": "Google News",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcW1EX0hZci1tVnNYRlBza3hkSVBnSFRTQmFibE01N2FBcmo2ZUdpcmdJTmxTQWk3eGhaeDkyOEFUY25pdmN2WTVkTl9wUFVMYVpqLUs1R0RKM2hLZEpXSWFTWlotYk93a1BTUzRWZ2NiT21pUkpWaW9JOHowQXNDWm1R?oc=5",
-      "excerpt": "Mandarin Oriental Gellert Budapest | 143 Rooms, Restored 1918 Landmark, Reopening Date Update&nbsp;&nbsp;stupidDOPE",
-      "cat": "concurrence",
-      "geo": "international",
-      "geo_label": "International",
-      "date": "Il y a 4h",
-      "iso_date": "2026-12-23T08:13:16+00:00",
+      "date": "Il y a 2h",
+      "iso_date": "2026-12-24T10:34:00+00:00",
       "alert": false
     },
     {
@@ -37,73 +24,151 @@
       "geo": "france",
       "geo_label": "Vendée",
       "date": "Il y a 8h",
-      "iso_date": "2026-12-23T04:11:39+00:00",
+      "iso_date": "2026-12-24T04:51:08+00:00",
       "alert": false
     },
     {
-      "id": "70cdc774536c9bd6bfa88275a3e59fc1",
-      "title": "The Trouble With Room Nights as a Measure of OTA Momentum",
+      "id": "24ae4735ac97bc586407abc5ce5af26a",
+      "title": "Why Is Qantas Cutting India Flights When Demand Is Rising?",
       "source": "Skift",
-      "link": "https://skift.com/2026/12/22/the-trouble-with-room-nights-as-a-measure-of-ota-momentum/",
-      "excerpt": "An online travel agency could report record room nights while its consumer businesses are losing competitive relevance. Agentic AI could accelerate a trend that the industry&apos;s most closely watched performance metric does little to illuminate.",
-      "cat": "tendance",
-      "geo": "international",
-      "geo_label": "International",
-      "date": "Il y a 16h",
-      "iso_date": "2026-12-22T20:06:56+00:00",
-      "alert": false
-    },
-    {
-      "id": "901cf5ec970957bf2df26874bfeb662a",
-      "title": "Destinations Turn Culinary Influence Into Travel Demand",
-      "source": "Skift",
-      "link": "https://skift.com/2026/12/22/destinations-turn-culinary-influence-into-travel-demand/",
-      "excerpt": "Food has always traveled across borders, but its commercial potential as a destination marketing tool remains largely untapped. As gastronomy plays a greater role in travel decisions, destinations will increasingly compete through their culinary identities.",
+      "link": "https://skift.com/2026/12/23/why-is-qantas-cutting-india-flights-when-demand-is-rising/",
+      "excerpt": "Travel between India and Australia keeps growing, but most passengers still connect through hubs such as Singapore and Dubai. Qantas&apos; seven-month pause suggests nonstop flying between the two countries pays only in peak season, and leaves Air India carrying the risk the rest",
       "cat": "innovation",
       "geo": "international",
       "geo_label": "International",
+      "date": "Il y a 8h",
+      "iso_date": "2026-12-24T04:10:24+00:00",
+      "alert": false
+    },
+    {
+      "id": "414b9c0e9e06a41de0d94dafe60eaf94",
+      "title": "Larry Ellison to Sell Sensei to Montage as the Longevity Brand Shrinks to One Resort",
+      "source": "Skift",
+      "link": "https://skift.com/2026/12/23/larry-ellison-to-sell-sensei-to-montage-as-the-longevity-brand-shrinks-to-one-resort/",
+      "excerpt": "The operator of Montage and Pendry hotels sees its Sensei acquisition as a chance to build smaller resorts catering to wealthy travelers who want to live longer.",
+      "cat": "concurrence",
+      "geo": "international",
+      "geo_label": "International",
+      "date": "Il y a 17h",
+      "iso_date": "2026-12-23T19:11:40+00:00",
+      "alert": true
+    },
+    {
+      "id": "6cefc95429fcf731fe1c17056706a598",
+      "title": "Inside IHG’s Plum Guide Deal: Investor Markdowns and a Luxury Bet on Chase",
+      "source": "Skift",
+      "link": "https://skift.com/2026/12/23/inside-ihgs-plum-guide-deal-investor-markdowns-and-a-luxury-bet-on-chase/",
+      "excerpt": "What proved a difficult investment for VCs could make considerably more sense inside a hotel company with 160 million loyalty members and a longstanding relationship with Chase.",
+      "cat": "tendance",
+      "geo": "international",
+      "geo_label": "International",
       "date": "Il y a 18h",
-      "iso_date": "2026-12-22T18:45:54+00:00",
+      "iso_date": "2026-12-23T18:36:38+00:00",
       "alert": false
     },
     {
-      "id": "3d37f6675b0c90c26d2e8d7d9217cbe4",
-      "title": "Private Equity’s Latest Cruise Deal Shows Investors Want the Demand Without the Ships",
-      "source": "Skift",
-      "link": "https://skift.com/2026/12/22/private-equity-investment-cruise-planners/",
-      "excerpt": "Private equity has found a way into the latest cruise boom: investing in the middlemen who book more than 60% of cruisers.",
+      "id": "8bb5cc1dea94df4d84ccdeb9bdec6481",
+      "title": "Avant d’accueillir le Crinkly de Calder, cette place d’Amboise abritait un hôtel : pourquoi a-t-il été détruit ? - lanouvellerepublique.fr",
+      "source": "Google News",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOQVRTb3pVeDRIcmF1MGxROEhtS2NScGxRLWVORnU2dHRYMGhZWTVBNkc3bDJMQ2JIMms1UkI0Y1p3eXNfRDFCSlVOUXJKeWN5N0NvNWxhX29lenRKNEZNLVhuYW85aGdYYUh2eDk3QlRXLWxqd0RJT251aGxLNTJocVlPTEtsbFAwQ0pBSWtSQWN3LS0wYk5GcV8yTEo0ZmZIVWFGem90SWVnSVdfTVJfMmFzTmNKNE1SOC1vQlZXYVRYSzJ5RmRzQlUxckEzdGJNNEhWTm85a2VlUjFZZDM4SHVES0N0MzgwZ1pGVTRXY05CRW0z?oc=5",
+      "excerpt": "Avant d’accueillir le Crinkly de Calder, cette place d’Amboise abritait un hôtel : pourquoi a-t-il été détruit ?&nbsp;&nbsp;lanouvellerepublique.fr",
       "cat": "tendance",
-      "geo": "international",
-      "geo_label": "International",
+      "geo": "france",
+      "geo_label": "France",
       "date": "Il y a 19h",
-      "iso_date": "2026-12-22T17:33:23+00:00",
+      "iso_date": "2026-12-23T17:01:57+00:00",
       "alert": false
     },
     {
-      "id": "739f033dbad6086049cfd515dc1628e7",
-      "title": "Slower Hotel Supply Can’t Fix the UAE’s Demand Problem",
+      "id": "d2efdeca5bf358bd01479dc1f7ad5b42",
+      "title": "Travel, 2027 and Beyond",
       "source": "Skift",
-      "link": "https://skift.com/2026/12/22/slower-hotel-supply-cant-fix-the-uaes-demand-problem/",
-      "excerpt": "A thin year for openings has spared UAE hotels some new competition, but it can&apos;t bring back the airlines and long-haul visitors they lost. Dubai still has about 28,000 rooms in its pipeline, and if they open before demand returns, the pressure on rates will get worse.",
-      "cat": "ouverture",
-      "geo": "international",
-      "geo_label": "International",
-      "date": "Il y a 23h",
-      "iso_date": "2026-12-22T13:29:25+00:00",
-      "alert": false
-    },
-    {
-      "id": "38558d27501c526fcbf078618e0c1d8b",
-      "title": "Gulf Airlines Are Chasing Africa’s Outbound Travelers",
-      "source": "Skift",
-      "link": "https://skift.com/2026/12/22/gulf-airlines-are-chasing-africas-outbound-travelers/",
-      "excerpt": "Gulf carriers have built networks around travelers from five of Africa&apos;s biggest markets, who now spend about $19 billion a year abroad. Hotel developers and most airlines haven&apos;t followed: only one of 168 brands signed in Africa is economy, and fewer than one in five i",
+      "link": "https://skift.com/2026/12/23/travel-2027-and-beyond/",
+      "excerpt": "For decades, the travel industry mistook the political momentum behind globalization for its own influence. We are now discovering the difference.",
       "cat": "tendance",
       "geo": "international",
       "geo_label": "International",
-      "date": "Il y a 23h",
-      "iso_date": "2026-12-22T13:22:56+00:00",
+      "date": "Il y a 20h",
+      "iso_date": "2026-12-23T16:53:44+00:00",
       "alert": false
+    },
+    {
+      "id": "bc9b23efd59bc467e34653d1bf38361a",
+      "title": "Marriott Funds Korean Partner to Run Series Hotels on Its Own Tech",
+      "source": "Skift",
+      "link": "https://skift.com/2026/12/23/marriott-funds-korean-partner-to-run-series-hotels-on-its-own-tech/",
+      "excerpt": "Marriott&apos;s stakes in Concept in India and The Hyoosik in South Korea point to another way to add hotels in bulk: back the local operator instead of paying key money hotel by hotel. In Korea, the money is going into the partner&apos;s own technology. Whether that pays off dep",
+      "cat": "innovation",
+      "geo": "international",
+      "geo_label": "International",
+      "date": "Il y a 20h",
+      "iso_date": "2026-12-23T16:29:01+00:00",
+      "alert": false
+    },
+    {
+      "id": "5f97d66e78705dc1410fce3965a77b30",
+      "title": "Skift Megatrends L.A. 2027: The Premiere Lands at LAX",
+      "source": "Skift",
+      "link": "https://skift.com/2026/12/23/announcing-skift-megatrends-la-2027/",
+      "excerpt": "Skift Megatrends comes to Los Angeles on January 14. At LAX, Skift’s research team and the executives behind the trends will put the 2027 report to the test in front of travel leaders.",
+      "cat": "tendance",
+      "geo": "international",
+      "geo_label": "International",
+      "date": "Il y a 20h",
+      "iso_date": "2026-12-23T16:02:34+00:00",
+      "alert": false
+    },
+    {
+      "id": "3e0edd81a4ac992defed86ef4e1f1249",
+      "title": "Mandarin Oriental Lutetia Paris Review: The Underrated Left Bank \"Palace\" - One Mile at a Time",
+      "source": "Google News",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBnS0s0X09RWEtSUFhfMDNQRUx6OXUtaTVWZkM0Y2E3U3pjcUk3NmMwczdqUzgwdzR6YlQxcjRzd0lTNWVTOEhPNkJ1bVQtMWlhUzRiWk9FU3cyMkc0MWxYdWdvRC0zdWpKdU5FMGRpNlR4N3dfa2c?oc=5",
+      "excerpt": "Mandarin Oriental Lutetia Paris Review: The Underrated Left Bank \"Palace\"&nbsp;&nbsp;One Mile at a Time",
+      "cat": "concurrence",
+      "geo": "international",
+      "geo_label": "International",
+      "date": "Il y a 21h",
+      "iso_date": "2026-12-23T15:29:46+00:00",
+      "alert": false
+    },
+    {
+      "id": "2ffe36549888f2e46aee6b5087d84a5a",
+      "title": "Berkshire’s Delta Stake Shows Airlines Have Changed Since Buffett Called the Stocks a ‘Death Trap’",
+      "source": "Skift",
+      "link": "https://skift.com/2026/12/23/berkshires-delta-stake-shows-airlines-have-changed-since-buffett-called-the-stocks-a-death-trap/",
+      "excerpt": "Warren Buffett once held up airlines as the worst kind of business. Berkshire&apos;s return under Greg Abel is a bet on what Delta has become: a premium and loyalty company that also flies planes.",
+      "cat": "tendance",
+      "geo": "international",
+      "geo_label": "International",
+      "date": "Il y a 21h",
+      "iso_date": "2026-12-23T15:23:35+00:00",
+      "alert": false
+    },
+    {
+      "id": "07dcc992040c855cae1f56af263b5655",
+      "title": "Fairmont Dallas: the Pyramid grows its herbs on the roof - La Revue des Hôtels",
+      "source": "Google News",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTzZUNmtVNXkzN0RLVnRKS1hYal8xWHBoaGUyeWNkTW1pbVR1ZkpmZ0lIbkttNDlaUElVcUpkdERIOEJ3LWFDNGk5M29GZkdlMFZXNUotdzBfQV9UbGgyZXVSMlkxOU45OGk3V0RKbDJ2Z2c5LTZpUktYaWQzcU44YWhkQ3llcnFD?oc=5",
+      "excerpt": "Fairmont Dallas: the Pyramid grows its herbs on the roof&nbsp;&nbsp;La Revue des Hôtels",
+      "cat": "tendance",
+      "geo": "international",
+      "geo_label": "International",
+      "date": "Il y a 1 j",
+      "iso_date": "2026-12-23T09:08:51+00:00",
+      "alert": false
+    },
+    {
+      "id": "a2104190eebd4d4cd8b0f747e118021a",
+      "title": "« Il y a des clients qui pleurent » : avec émotion, ces gérants passionnés ferment leur restaurant après 23 ans d’activités près de Nantes | Presse Océan - Ouest-France",
+      "source": "Google News",
+      "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPNjQ2U04waUlkdy00c2dEQndGR21vYWxiOEVqNU9mdUxkYVBUS2VZby1URTdKd3d2NzYtNHJIWXlZNGo1bkhGSHpBZGJNcnhzRmhzcWFjVW1leS1td2REbXN1WGtGSUtFWk1COEhBNUlrNXFyeGhFWmJDN0dDREZ4d3VTVDJnSUFfTlkxY1BsTE5QWDZIMnlUbVNoZTNnQ1ZsNk5BVHJ1azRkc1NCd1lCM0hFTGFsalNoekpDM0xaWlFIUXBnVGNndUk1RHkya0hHdldhaWFaYlhpQ0piaS1PVVI1MmxWZkZKejRtVFBwU3hzVTRKQWtjcUhMcllqaFhMQVlZNGRtbTV1ZFRLaUFEejRmOWdrMklBTERrejV4cFQwM2tmQUt5cUR3V2pyY210Zk5YNDl4cUgxRzA?oc=5",
+      "excerpt": "« Il y a des clients qui pleurent » : avec émotion, ces gérants passionnés ferment leur restaurant après 23 ans d’activités près de Nantes | Presse Océan&nbsp;&nbsp;Ouest-France",
+      "cat": "gastronomie",
+      "geo": "france",
+      "geo_label": "Anjou / Nantes",
+      "date": "Il y a 1 j",
+      "iso_date": "2026-12-23T05:36:06+00:00",
+      "alert": true
     },
     {
       "id": "ac717000984b6f0c039d6421a394f92c",
@@ -114,7 +179,7 @@
       "cat": "concurrence",
       "geo": "france",
       "geo_label": "France",
-      "date": "Il y a 1 j",
+      "date": "Il y a 2 j",
       "iso_date": "2026-12-22T11:36:00+00:00",
       "alert": true
     },
@@ -127,7 +192,7 @@
       "cat": "concurrence",
       "geo": "france",
       "geo_label": "France",
-      "date": "Il y a 1 j",
+      "date": "Il y a 2 j",
       "iso_date": "2026-12-22T11:36:00+00:00",
       "alert": true
     },
@@ -140,7 +205,7 @@
       "cat": "concurrence",
       "geo": "international",
       "geo_label": "International",
-      "date": "Il y a 1 j",
+      "date": "Il y a 2 j",
       "iso_date": "2026-12-22T02:58:00+00:00",
       "alert": false
     },
@@ -153,47 +218,8 @@
       "cat": "tendance",
       "geo": "international",
       "geo_label": "International",
-      "date": "Il y a 1 j",
-      "iso_date": "2026-12-21T19:56:00+00:00",
-      "alert": false
-    },
-    {
-      "id": "04c09308826b3b10a332cf5046c7e150",
-      "title": "Airbnb Is Looking to Strike Deals With Ticket Marketplaces",
-      "source": "Skift",
-      "link": "https://skift.com/2026/12/21/airbnb-is-looking-to-strike-deals-with-ticket-marketplaces/",
-      "excerpt": "Airbnb wants to get to travelers before they start looking for somewhere to stay. Ticketing could give it a considerable head start.",
-      "cat": "tendance",
-      "geo": "international",
-      "geo_label": "International",
-      "date": "Il y a 1 j",
-      "iso_date": "2026-12-21T17:47:19+00:00",
-      "alert": false
-    },
-    {
-      "id": "c4786b72b142e2388a1a8974904755f3",
-      "title": "The End of Snow",
-      "source": "Skift",
-      "link": "https://skift.com/2026/12/21/the-end-of-snow/",
-      "excerpt": "Travel businesses that depend on snow face a less predictable winter as climate change makes it harder to count on, and the main fix, snowmaking, is costly and carries climate costs of its own.",
-      "cat": "gastronomie",
-      "geo": "international",
-      "geo_label": "International",
-      "date": "Il y a 1 j",
-      "iso_date": "2026-12-21T15:34:36+00:00",
-      "alert": false
-    },
-    {
-      "id": "c7f86b91301c403ffc4710cd905bc44d",
-      "title": "Riyadh Air Retains Its 2030 Goal With 15 Destinations and a Damaged Hub",
-      "source": "Skift",
-      "link": "https://skift.com/2026/12/21/riyadh-air-retains-its-2030-goal-with-15-destinations-and-a-damaged-hub/",
-      "excerpt": "Riyadh Air needs more planes and a working hub to grow from 15 destinations to 100 by 2030. State backing can&apos;t speed up aircraft deliveries or bring foreign airlines back to Riyadh, so the target now looks more like an ambition than a plan.",
-      "cat": "tendance",
-      "geo": "international",
-      "geo_label": "International",
       "date": "Il y a 2 j",
-      "iso_date": "2026-12-21T12:41:58+00:00",
+      "iso_date": "2026-12-21T19:56:00+00:00",
       "alert": false
     },
     {
@@ -205,7 +231,7 @@
       "cat": "ouverture",
       "geo": "france",
       "geo_label": "France",
-      "date": "Il y a 2 j",
+      "date": "Il y a 3 j",
       "iso_date": "2026-12-21T05:52:04+00:00",
       "alert": false
     },
@@ -218,7 +244,7 @@
       "cat": "concurrence",
       "geo": "france",
       "geo_label": "France",
-      "date": "Il y a 2 j",
+      "date": "Il y a 3 j",
       "iso_date": "2026-12-21T05:06:00+00:00",
       "alert": true
     },
@@ -231,7 +257,7 @@
       "cat": "concurrence",
       "geo": "france",
       "geo_label": "France",
-      "date": "Il y a 4 j",
+      "date": "Il y a 5 j",
       "iso_date": "2026-12-19T10:51:03+00:00",
       "alert": true
     },
@@ -244,22 +270,22 @@
       "cat": "concurrence",
       "geo": "international",
       "geo_label": "International",
-      "date": "Il y a 4 j",
+      "date": "Il y a 5 j",
       "iso_date": "2026-12-18T14:04:56+00:00",
       "alert": false
     },
     {
-      "id": "4e1c6ef9e8359bd60ad5d7d0a320ac83",
-      "title": "Fontenille Collection : Caché derrière des haies de cyprès, aux - L'Hôtellerie Restauration",
+      "id": "adace4dd25ebf6e528aef0c5b55c5872",
+      "title": "Les grands salons à ne pas manquer en 2027 à Paris et en Île-de-France - Sortir à Paris",
       "source": "Google News",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaldZbFlaVGNXMEpkVEVDVUI3aUFJSHhfTEU3U1FBWmJ2WjFxcWN6QTR2STU2WnV6ZDhYZC1kd2xwZVp3RGYxOF9yd25oQzRmUUtzdkdJYWg2dHBVM2Y4cFFOZjJzS2JDUG1HV09ZZ1U2bXU1TE1tYjJfRF96OUpIVThfbzNERC1UaDNnRTZxM0kzUHlnSWpMZHM3aUtmSlBidVRORQ?oc=5",
-      "excerpt": "Fontenille Collection : Caché derrière des haies de cyprès, aux&nbsp;&nbsp;L'Hôtellerie Restauration",
-      "cat": "concurrence",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObVE0djdiVkZQSFFwdHUtcWlxNk1hdlZFaEp4WWNndEZWZ3hFUFEwQmsyYnRzVnJBWGY5RnVYaU83MWVZZDl6ZWNWMU15SlM2WXJnMzBEbHdZMnR1VVVSQ244NVpaTm1FeUJmY052QlhuNWxOVUl3UEdLNUZNV1JrYk9CUnNTblVRdG5zelZGWG85bF9MdkdNandzRjlhaVpQU19PeHRRUkl5TG1kV3VjRW5MUTh6YnZEYmU4S24wT3R4QUdYM1E?oc=5",
+      "excerpt": "Les grands salons à ne pas manquer en 2027 à Paris et en Île-de-France&nbsp;&nbsp;Sortir à Paris",
+      "cat": "tendance",
       "geo": "france",
       "geo_label": "France",
       "date": "Il y a 6 j",
-      "iso_date": "2026-12-17T08:57:14+00:00",
-      "alert": true
+      "iso_date": "2026-12-17T13:01:01+00:00",
+      "alert": false
     },
     {
       "id": "bb69395f746e282b2d50c2c76ca7ea74",
@@ -270,7 +296,7 @@
       "cat": "concurrence",
       "geo": "france",
       "geo_label": "France",
-      "date": "Il y a 6 j",
+      "date": "17/12/2026",
       "iso_date": "2026-12-17T05:00:00+00:00",
       "alert": true
     },
@@ -283,7 +309,7 @@
       "cat": "innovation",
       "geo": "france",
       "geo_label": "Vertou",
-      "date": "Il y a 6 j",
+      "date": "16/12/2026",
       "iso_date": "2026-12-16T17:42:20+00:00",
       "alert": false
     },
@@ -301,16 +327,29 @@
       "alert": true
     },
     {
-      "id": "ee4d7dc69bbbe71c65089ef39d007508",
+      "id": "64593d5f140398020c4818c639f851f1",
+      "title": "Alerte canicule : cet hôtel en Bretagne est la meilleure échappée fraîcheur de l’été - Marie Claire",
+      "source": "Google News",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQc1FDZnhOZmtxd2JnMjU2UHRGSU9GT09xS1V0N2c3TTBHLVhOY0N3dWtQdGtJX19sMkk4bTN1dlpwZ29lZjkwZDlUcmZqZnQtMEZKeUw4cC1nM1lILU1URFdBWjVkenVXTk54ZXc0b3VJTUl6czI2MGdsSEpFd2tRODNVMlNrU1BQTU00VmxRYWhQZVo1WkVhcUprdzNiOWt3alBlOXpfYkpQVGh0RUpxbU1ZZU82Y1BIc280RTllNV9ZMl9IYTJzM1FjSkpEbzRUQkFsWTk5M1VTYWs2dHFTQm9XWnIzZ2Jy?oc=5",
+      "excerpt": "Alerte canicule : cet hôtel en Bretagne est la meilleure échappée fraîcheur de l’été&nbsp;&nbsp;Marie Claire",
+      "cat": "tendance",
+      "geo": "france",
+      "geo_label": "France",
+      "date": "15/12/2026",
+      "iso_date": "2026-12-15T17:49:26+00:00",
+      "alert": false
+    },
+    {
+      "id": "b6946c0c90d80fd8a3e6c79a1ee8854f",
       "title": "Fontenille Collection : L’hôtel Les Grands Carmes ouvrira ses portes - L'Hôtellerie Restauration",
       "source": "Google News",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOVNkdXdGTWRwb095RnFfWE9NVEJiVXFUdmptY0lVbzVmYXhSYXJnVFV3eWxtRm5HbVZ5MVNwb1VCVkg0OVk0cHFZU2VoLWFweHhObXFkaHdidVl5aFN1NnA5SXFidmphRGtNeHFkamppTF94WVR5eTl1eWlJNll4eWxsMHhyNHVVWUgzWlhxYkRIQ01FNDJjRjRjSXhsM3hfbUdxUA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONGcxb1VESmJwMzQxaUFTck9sRHhhM0pEdUJIRmhaZjdRSHd6SGFRXzdqNm82RzlsRE1maml0Wlk1UU1CTjExMFhxZE9wS2s0SzVTb1RoRG5pU2lrMWJibUlESTVPQjFXbzZHdkdLVXppUlQ3RHNDZF94emxtMTc2RHBva0c4Q0FiN1VhdGxqTmhGZ1pWWm1YQVdpdlZfWF95WF9wYg?oc=5",
       "excerpt": "Fontenille Collection : L’hôtel Les Grands Carmes ouvrira ses portes&nbsp;&nbsp;L'Hôtellerie Restauration",
       "cat": "concurrence",
       "geo": "france",
       "geo_label": "France",
       "date": "15/12/2026",
-      "iso_date": "2026-12-15T10:13:39+00:00",
+      "iso_date": "2026-12-15T10:28:42+00:00",
       "alert": true
     },
     {
@@ -336,7 +375,7 @@
       "geo": "international",
       "geo_label": "International",
       "date": "14/12/2026",
-      "iso_date": "2026-12-14T07:35:23+00:00",
+      "iso_date": "2026-12-14T08:00:00+00:00",
       "alert": false
     },
     {
@@ -418,6 +457,19 @@
       "alert": false
     },
     {
+      "id": "9c834fe8f5d6151d45e2a48298eef3b8",
+      "title": "L'hôtel de luxe nîmois l'Imperator placé en redressement judiciaire - L'Echo touristique",
+      "source": "Google News",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZlFhTUg4eWNmZUNNWlBHbHpLa292QTdRTVhLa1l5V0pWczkxczZ3dkE4TWFjck5DS053MmZDekdjc21HWlVZR2ZDOFV3NjNWV09IWWtSNTcyTzRZNEtVeDd4Y0Q0MEtEUlpObHdId0JMR0RGemY3bm04TUhIaVV0Y2NPMHJkanNJTGc0X1BvNFRfQnh0ckFYYzA5a0x0U0o3cHJ5eTd6MHc0VE0?oc=5",
+      "excerpt": "L'hôtel de luxe nîmois l'Imperator placé en redressement judiciaire&nbsp;&nbsp;L'Echo touristique",
+      "cat": "innovation",
+      "geo": "france",
+      "geo_label": "France",
+      "date": "02/12/2026",
+      "iso_date": "2026-12-02T18:07:21+00:00",
+      "alert": false
+    },
+    {
       "id": "1909801a16cb1f06857943005c4b5117",
       "title": "9 Trends Driving the Hospitality Industry in 2026 - Oracle NetSuite",
       "source": "Google News",
@@ -465,6 +517,19 @@
       "cat": "tendance",
       "geo": "france",
       "geo_label": "France",
+      "date": "28/11/2026",
+      "iso_date": "2026-11-28T08:00:00+00:00",
+      "alert": false
+    },
+    {
+      "id": "d5577baad37876482742ece958e277c2",
+      "title": "Rwanda’s Ultra-Luxury Hotel List Grows to Twelve - KT PRESS -",
+      "source": "Google News",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRFRlblhGQ1NQUVpycUF0ZS1RMk45enQ3VENsQU5kYlh6UGdLSE4wM1Nrb2g5aVk0NFpZN09xM0Q2UThPTjUxQ1lwbUgxdGNWQ3JzdFVYUUZZNEpCbl8xR0NObWhkS2hEZXQ5VzIyUUZ3bGVVTVA0Y1VHMGh4eEx1Szk5LURSZw?oc=5",
+      "excerpt": "Rwanda’s Ultra-Luxury Hotel List Grows to Twelve&nbsp;&nbsp;KT PRESS -",
+      "cat": "tendance",
+      "geo": "international",
+      "geo_label": "International",
       "date": "28/11/2026",
       "iso_date": "2026-11-28T08:00:00+00:00",
       "alert": false
@@ -535,17 +600,30 @@
       "alert": true
     },
     {
-      "id": "ba5598f4b7b138cd222d6466cbba516c",
-      "title": "Retransmise pour la 1ère fois en direct sur France 3: la cérémonie des étoiles du Michelin aura bien lieu en mars 2027 à Lyon - Vivre villes",
+      "id": "d313a5b61faa739d6a969c0aa0d9cffe",
+      "title": "Lyon accueillera la prestigieuse cérémonie du Guide Michelin en 2027 - Lyon Mag",
       "source": "Google News",
-      "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQdTJzZ3p5bHVjems1cW1xYUU2cW9FdWs3Z2NGdk82QWZYUXdCVzR5MFBNMUk3anhtUFEyYXU3VFJQUG9iS1lXOEtnRWk2R2RCa1RGN1FIZXZBREpQb3I5TzRFYkVUczZUT3IxaHNZNUhuOHlaaG1OMS1jZ1g3ZUJwX05RMEVCQ2ZPZ1FUNnhzT0VKY21aUEZTdVRadWRaMVJ6Q3duZnNpamJwU0VYVlJLTUZ3QzNseDRUM05tNG90eUN3MnQtR0xldUNza19HdVQxWVFHWnZMeEFKX3N0RnBmby14eWNqc0tKU3NHU0NwTTZIUXlpSGdnYXpnakhOd00tdTFUbWtRRjFQN0VBZUxROExNb0s?oc=5",
-      "excerpt": "Retransmise pour la 1ère fois en direct sur France 3: la cérémonie des étoiles du Michelin aura bien lieu en mars 2027 à Lyon&nbsp;&nbsp;Vivre villes",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlBYaV9DQ2JLRjBocF9zZlg1Q1pmOHd5MWRTN2ctcVcxdnE1UnF6MXNrOFV1Z2E5b1hKbVNBT0h6d2JkWTZ4bWJWSnVfMnBuVEc3OU9OUzd6Z05DbFFjdktSdEZtcWc2cVNSdGlBdTBXLTIzOGVyaVRINXo1aUFwLWhBUDZBS2JGempRXzF2SmZ1bVBSTy1Mbkc5UlJPUEhxdllsaUVrRGtvX2M?oc=5",
+      "excerpt": "Lyon accueillera la prestigieuse cérémonie du Guide Michelin en 2027&nbsp;&nbsp;Lyon Mag",
       "cat": "gastronomie",
       "geo": "france",
       "geo_label": "France",
       "date": "26/11/2026",
       "iso_date": "2026-11-26T08:00:00+00:00",
       "alert": true
+    },
+    {
+      "id": "cd6fce724a87458929a7e83f39dc1594",
+      "title": "Un nouvel hôtel et spa 5 étoiles va ouvrir dans le centre d’Aix-en-Provence - mesinfos",
+      "source": "Google News",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQ0xRRE9mMXlDZUZRdTFwSjZIN3NDbE03RDVYd0JoRDg4Vjg3NGVKWTVfa3dWWlc3YlNtYzJsZVhFWlV3N2hOVzdiTC1MWUI1a0J3TC1RWm93dUtlaWl0MjdmbTIwWFlWWXh6NDZnRG9GMmZQa3phY3ZjX1ZKYlJYWllJemk4TmwydlJhX2NsVTkwWm9wamxvdG1lYUt3VlNEVnByYkNUWEVYTUxoclBEdk53QVdCQzNFNDgyVDR4MDdhbnpncG9IUQ?oc=5",
+      "excerpt": "Un nouvel hôtel et spa 5 étoiles va ouvrir dans le centre d’Aix-en-Provence&nbsp;&nbsp;mesinfos",
+      "cat": "gastronomie",
+      "geo": "france",
+      "geo_label": "France",
+      "date": "25/11/2026",
+      "iso_date": "2026-11-25T08:00:00+00:00",
+      "alert": false
     },
     {
       "id": "5cc86ff29b23af089128a0e078fa47d4",
@@ -600,6 +678,19 @@
       "alert": false
     },
     {
+      "id": "4c0f3e65f73a576e17e315e41ef69d7f",
+      "title": "Les trains de Noël les plus magiques d'Europe cet hiver - Euronews",
+      "source": "Google News",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSjlaQzZYZllsNkFLNXFGc196WVVjMGpCYWlleFJ5QXI1QkdzNkRVUm5zcjFKVHFLaEluTnZORDA2emVJbUtaSnRTNlc2NWwtWUxESE80SHMwbjdsQ2piTWVVYUs1NHUxSEo0VzJRYTZoRzc4WTJZemVhUDN2RVdqRkx2UGhHSFhfcXZJTUJlYWdqUDA?oc=5",
+      "excerpt": "Les trains de Noël les plus magiques d'Europe cet hiver&nbsp;&nbsp;Euronews",
+      "cat": "tendance",
+      "geo": "france",
+      "geo_label": "France",
+      "date": "19/11/2026",
+      "iso_date": "2026-11-19T08:00:00+00:00",
+      "alert": false
+    },
+    {
       "id": "73ecbcefca0178c1750bab81f3c6cff1",
       "title": "Le Petit Château de La Ferté-Vidame, en Eure-et-Loir, deviendra un hôtel cinq étoiles de 35 suites avec spa - La Revue des Hôtels",
       "source": "Google News",
@@ -650,19 +741,6 @@
       "date": "16/11/2026",
       "iso_date": "2026-11-16T08:00:00+00:00",
       "alert": true
-    },
-    {
-      "id": "45da9b897a75bbf015189964ad919be4",
-      "title": "Voici l'hôtel de luxe secret à 20 km de Bordeaux où les Bleus se cachent avant le match France-Turquie - Le Bonbon",
-      "source": "Google News",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMm5pVGtnQmh6WFZ0M1lkWUdsNmlFRFZiWW85aC03SW05NkhIajlmX2E5cEtDN0ZoSE50dmVudWJ0Y2tiSWgzakdDWGZ5UW1mSFFtNEdtNlBKa0QwSWNDcGh6Yl9fZlVveVBPd0lWTHRIbFN4eVB1N2ZYaXpTd3F5U3BUSXE3dE9nM1IwUHNHY1p3bHVHX3VlV1hQd1A3ZXI3V185Ul9RZHU1S1dNbExSOVJURklGTk42UkZwMUVVUU4?oc=5",
-      "excerpt": "Voici l'hôtel de luxe secret à 20 km de Bordeaux où les Bleus se cachent avant le match France-Turquie&nbsp;&nbsp;Le Bonbon",
-      "cat": "tendance",
-      "geo": "france",
-      "geo_label": "France",
-      "date": "12/11/2026",
-      "iso_date": "2026-11-12T08:00:00+00:00",
-      "alert": false
     },
     {
       "id": "a0fc3994ad217c8ba3874c1146b5cf98",
@@ -834,19 +912,6 @@
       "alert": false
     },
     {
-      "id": "8d21c270510d2a6798dc364f990cdebe",
-      "title": "Vincent Billiard prend la direction des Opérations de Cheval Blanc et quitte le groupe Rosewood - Hospitality ON",
-      "source": "Google News",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRHZmZ0FEUXFNQ0xucVNyckFKMWVCZmZEQVpMTXFCTHRaazZNaDA1OHpoVDhadThKU29tV0ZlbnhIaEdpSDNCZWFpVFE1dmd6aTk2blZpbVdIN09TMk9ZbkdHWTRLbWhGal9US0YteWNHeHRzTzVjejFxT1ZVS0E2V25xQXdmRWNwYmxmNUtqcWVYVDRBRU5KckI0VlRMRnQwQkJsT1daYjdaT251aWE0OWdBSEdwUnpwRlFRekNCNlhWcHA1eGc?oc=5",
-      "excerpt": "Vincent Billiard prend la direction des Opérations de Cheval Blanc et quitte le groupe Rosewood&nbsp;&nbsp;Hospitality ON",
-      "cat": "concurrence",
-      "geo": "france",
-      "geo_label": "France",
-      "date": "01/10/2026",
-      "iso_date": "2026-10-01T07:00:00+00:00",
-      "alert": true
-    },
-    {
       "id": "199c4059b7768772ec7ec6a2d2083839",
       "title": "The Wildest New Hotel Designs At The 2026 Radical Innovation Awards - Forbes",
       "source": "Google News",
@@ -870,19 +935,6 @@
       "geo_label": "International",
       "date": "27/09/2026",
       "iso_date": "2026-09-27T07:00:00+00:00",
-      "alert": false
-    },
-    {
-      "id": "f88639c0828f200251c02e9641d4cd02",
-      "title": "A Belle-Ile-en-mer, Valode & Piste et Eiffage Construction transforment la citadelle Vauban en hôtel de luxe pour le groupe Accor - Le Moniteur",
-      "source": "Google News",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRUt5anFtRDU0UjhGY0E1SWFRX3ExcDlWWUxIN181UXVjTmpRUGdwdFNWa0tMMFQwNWgzSWk4MlVqQkpkQzhZV0h1Y21SUzVkblV5RWs1d3BrV25hU1dUM2hKWDkzZkVscC0ydTYtaEdEM0F2bk9SWERsdk5Gd09kV3M1cDAyYXkydWtFV1dfN2lnN0o2UmVsRlJvLXJDb2lwbHdpNnl0M0VkWW0wOFBaTjlmamdHNlpyM3RDaUJjQW9lNmptbmNSYW1vYw?oc=5",
-      "excerpt": "A Belle-Ile-en-mer, Valode & Piste et Eiffage Construction transforment la citadelle Vauban en hôtel de luxe pour le groupe Accor&nbsp;&nbsp;Le Moniteur",
-      "cat": "tendance",
-      "geo": "france",
-      "geo_label": "Pays de la Loire",
-      "date": "25/09/2026",
-      "iso_date": "2026-09-25T07:00:00+00:00",
       "alert": false
     },
     {
@@ -1042,19 +1094,6 @@
       "alert": true
     },
     {
-      "id": "f7023318f824a8a2d22da6a1bf1e3d41",
-      "title": "\"Nous, ce qu'on cherche, c'est la tranquillité\" : ces Français qui passent leurs vacances en mode slow tourisme - TF1 Info",
-      "source": "Google News",
-      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPWlhWRFprYU1xNTVHSzFUaVdpaGVsWGxoMGs5NU45RjlRQkQ5UUY4OTJIOHkyeHpFWkltbGxiUWd5MXRWVWxJRXJnTDFvemllZ2tmZ2g1Y0ZHNi11OG41YUhaTWZLR2FVcmlxVXk4WDFtcFZidUUtNGRDajMwX2U0V3h3bm45cENjMGYyekU1WE5sanptdWpFc29hcXkxTXV1Ukl1N3ZTSWxRN21HTTN2LW9KTkd1RlI5c3N2RUNaZ2U0S1Y2UUE2VElrUzU0amNwNjNIR0V5T0pmOFRHY1dwZWVOM0E5ellzU0E5MlhPMXdBQlFMQlh4Ty1PbE1hcF9GTXoxQzhJNFFpWHdhaFN2ejRxQm9fODQ?oc=5",
-      "excerpt": "\"Nous, ce qu'on cherche, c'est la tranquillité\" : ces Français qui passent leurs vacances en mode slow tourisme&nbsp;&nbsp;TF1 Info",
-      "cat": "tendance",
-      "geo": "france",
-      "geo_label": "France",
-      "date": "19/08/2026",
-      "iso_date": "2026-08-19T07:00:00+00:00",
-      "alert": true
-    },
-    {
       "id": "2c69ccb998b7e85f617eb79e9837b7db",
       "title": "State of luxury: how hotels are evolving into galleries, wellness labs and private clubs - the50.com",
       "source": "Google News",
@@ -1117,19 +1156,6 @@
       "geo_label": "Briollay",
       "date": "28/07/2026",
       "iso_date": "2026-07-28T07:00:00+00:00",
-      "alert": false
-    },
-    {
-      "id": "0f1712d24d86794a86f5b3afceb4d2c5",
-      "title": "Avant/Après : L'ancien château LU et siège de Maisons du Monde devient un hôtel - Maison à part",
-      "source": "Google News",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOemVqUlRwV2YwN19JYW9yZjlUaVhlMFZGX2lETHpsVDZpR01rSWF5M3ZzZndSZ2hLTUhIUHk2eXZWTkJrOVRheXgtV1N0MllGUE5NMjFYaGI3a3k3NUZBazdHandvcFkwN2g2ekE1aDVrSUFnbGY3eFZ2TkZfajVEc1YxdGVPZG90dS1SUUViNG82T2tHWllGTVpzdG5RbVBuYjRNZy1HVlg4QUlN?oc=5",
-      "excerpt": "Avant/Après : L'ancien château LU et siège de Maisons du Monde devient un hôtel&nbsp;&nbsp;Maison à part",
-      "cat": "tendance",
-      "geo": "france",
-      "geo_label": "Loire-Atlantique",
-      "date": "24/07/2026",
-      "iso_date": "2026-07-24T07:00:00+00:00",
       "alert": false
     },
     {
@@ -1221,6 +1247,19 @@
       "geo_label": "Briollay",
       "date": "10/07/2026",
       "iso_date": "2026-07-10T07:00:00+00:00",
+      "alert": false
+    },
+    {
+      "id": "ef9beeeab1c8240013a66d098c68092b",
+      "title": "« Nos pensionnaires doivent se sentir comme à la maison » : un « hôtel » haut de gamme pour chats ouvre en Vendée - Ouest-France",
+      "source": "Google News",
+      "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNUkR3bThaZWFrZjZqVVpJRjJlN3RmYWFsY044ZnplMGh6UTNNS0gwYWZMMlVEM0tSM2xadW9vNGQwWnVWdVVnRXJvWjlXaUY4SExrSENvTEVwSUZadlVGSkFsVEY4anZRSjl4TlFFdnRidXRuVzR0djg3Q0FpeGtGSmRSSGh0ZmhDUmtNSWFWZldTM0xDbTZUZ2F3LTlVODNjSXlHRDZJY1hBTnI2VDNXaTJRRzFQZklRaVlSTlZyQk14b2kxX3BlS1J6TmpWX2d2V29PbTNhdElXejRDdjRBX0pwMlN1VGVsTkZsUmJuOU9ndnNjbGhkUllZMkoxMFlnVDJQMlI2V0p1SnRPQi13a3hwNXRHbXNiRjlNUA?oc=5",
+      "excerpt": "« Nos pensionnaires doivent se sentir comme à la maison » : un « hôtel » haut de gamme pour chats ouvre en Vendée&nbsp;&nbsp;Ouest-France",
+      "cat": "ouverture",
+      "geo": "france",
+      "geo_label": "Pays de la Loire",
+      "date": "09/07/2026",
+      "iso_date": "2026-07-09T07:00:00+00:00",
       "alert": false
     },
     {
@@ -1328,19 +1367,6 @@
       "alert": false
     },
     {
-      "id": "c72c8bacd7eed60b4f35533c543a6f70",
-      "title": "PARIS : Hôtellerie - Fontenille Collection célèbre ses 10 ans et accélère son expansion - Presse Agence",
-      "source": "Google News",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOanFtem9rWldMM2o2M29CdTg4WTcxc1V0YXZUY0RvVGtSMzR2TWFSNWtxVzlCQXZMYmN5bFBvOFJxTHRPUHlVQTdPQXh4bzJLWmRFS0JVXzF3ZkxKWEJCUldUcWZhdnFYeVRUakdYQ080Nzd4VFhURXRKYnpNbWpGYjI1NmYybGYzOVNNMnJZdFNkYTVmSXJHRFR2OFFWU3BEVjJpejZzc3R0VmVX?oc=5",
-      "excerpt": "PARIS : Hôtellerie - Fontenille Collection célèbre ses 10 ans et accélère son expansion&nbsp;&nbsp;Presse Agence",
-      "cat": "concurrence",
-      "geo": "france",
-      "geo_label": "France",
-      "date": "23/06/2026",
-      "iso_date": "2026-06-23T07:00:00+00:00",
-      "alert": true
-    },
-    {
       "id": "72d587bf475ae86d8575402f995e27cc",
       "title": "On a testé l'Attilio, la nouvelle table du Château du Portereau - l'Essentiel media",
       "source": "Google News",
@@ -1393,6 +1419,19 @@
       "alert": true
     },
     {
+      "id": "774fa8b5b7401f5f381b5c2275eeac2e",
+      "title": "Le Château du Portereau, ancienne propriété de la famille LU à Vertou - l'Essentiel media",
+      "source": "Google News",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObEFtZDZONjhOR01uWG5YY010ZW01QzNfcDhjcWl2NWFfMDhBRmlLODBldVhVME5mQjRGY0ZIRVRURklwdmgzbW5MZ0VjTUlYU2dqby0wcklZaHFLZXgweG1ucHJTWjJzYlAxLWRJOEdNek94MFd2Y090M2lLSG1VeDVpNlhTc3VQTndSODBsMW4zcFJHaVdSV1Nha3p5Xy1lT003N2xTdWx3QXdRbEZocHM3UDhSVHpRbWhV?oc=5",
+      "excerpt": "Le Château du Portereau, ancienne propriété de la famille LU à Vertou&nbsp;&nbsp;l'Essentiel media",
+      "cat": "innovation",
+      "geo": "france",
+      "geo_label": "Vertou",
+      "date": "28/05/2026",
+      "iso_date": "2026-05-28T07:00:00+00:00",
+      "alert": true
+    },
+    {
       "id": "49c3d6066e2c91d197a559e615a2dd04",
       "title": "Venise : on a poussé les portes d’Airelles Palladio, le nouveau refuge de luxe face à Saint-Marc - Le Figaro",
       "source": "Google News",
@@ -1404,19 +1443,6 @@
       "date": "22/05/2026",
       "iso_date": "2026-05-22T07:00:00+00:00",
       "alert": true
-    },
-    {
-      "id": "71d972d4b1c6b189e33501821ac76a30",
-      "title": "Green human resource management and employee retention: the roles of innovative climate, knowledge sharing, and mindfulness in Vietnamese luxury hotels | Humanities and Social Sciences Communications - Nature",
-      "source": "Google News",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GSXlJOGxEd3A5RmJXbFlIUWZab0tQZGFDOG1qMURHajdEQjB4Q0RJUDB2eFBJcU5jbWVZOVk4eEpYTjFWRndRVV9ocUIyUTVVTF9fR1Zqc29CYlJUX0g4?oc=5",
-      "excerpt": "Green human resource management and employee retention: the roles of innovative climate, knowledge sharing, and mindfulness in Vietnamese luxury hotels | Humanities and Social Sciences Communications&nbsp;&nbsp;Nature",
-      "cat": "innovation",
-      "geo": "international",
-      "geo_label": "International",
-      "date": "22/05/2026",
-      "iso_date": "2026-05-22T07:00:00+00:00",
-      "alert": false
     },
     {
       "id": "79276389749fb5dabac70be561108fdc",
@@ -1533,32 +1559,6 @@
       "geo_label": "Loire-Atlantique",
       "date": "08/04/2026",
       "iso_date": "2026-04-08T07:00:00+00:00",
-      "alert": true
-    },
-    {
-      "id": "08db894cdcb9d92c138ae2aefd28bb64",
-      "title": "Val de Loire : les plus beaux hôtels de la région - YONDER",
-      "source": "Google News",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUl9EbTZOd3BlYndNWXJ3M2ZHSlVFSUNScVZEVm5DUkZfR2psRUNXdVpNaXRUWGgycEVFRjY5NXpPV0ROamxUYkhJUEVQb1Rxb0g2REpMU1Q0TGRXbDY4YkdVQi1DTUM0cHkwblA2U2dUdHp0V1ZZd0wwbzJUbkE3dHRQc0p3bEdNZU80cGtiZGpJN3dyWEFXYXdaTVpPRXM?oc=5",
-      "excerpt": "Val de Loire : les plus beaux hôtels de la région&nbsp;&nbsp;YONDER",
-      "cat": "tendance",
-      "geo": "europe",
-      "geo_label": "Val de Loire",
-      "date": "28/03/2026",
-      "iso_date": "2026-03-28T07:00:00+00:00",
-      "alert": false
-    },
-    {
-      "id": "dd1a5de0fc53945f92445bee02218eba",
-      "title": "Fontenille, la collection qui réinvente l’hôtellerie française - Le Figaro",
-      "source": "Google News",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNW5aR2RsMzhobHRrLVNaUFc3MFU1cEdLdmZiNjhxNzlFQ3I2ZVZhUF9TTHl3b3pmY2ZaYlZZWDhmOVROZDBjLVdKRFFBanRoeU1IenVaX2RfdFo2OVFUam1YeW1aVWFHYTdTOElWeWdXWnladnYwMy1TaEwyY2VQZlUtRnZMTWIxNzRPQ252em91TnJhWFc2YzduVXlTMEJvQlVMZGhuYkdxN3hVTHc?oc=5",
-      "excerpt": "Fontenille, la collection qui réinvente l’hôtellerie française&nbsp;&nbsp;Le Figaro",
-      "cat": "concurrence",
-      "geo": "france",
-      "geo_label": "France",
-      "date": "27/03/2026",
-      "iso_date": "2026-03-27T07:00:00+00:00",
       "alert": true
     }
   ]

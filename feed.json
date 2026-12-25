@@ -1,19 +1,6 @@
 {
-  "updated": "2026-12-24T12:55:09.652426+00:00",
+  "updated": "2026-12-25T12:47:09.975251+00:00",
   "items": [
-    {
-      "id": "49ec4595dc9827d1d67265d3d6e8a380",
-      "title": "The Future Luxury Flagship: the Relationship Between Guest and Host",
-      "source": "Skift",
-      "link": "https://skift.com/2026/12/24/the-future-luxury-flagship-the-relationship-between-guest-and-host/",
-      "excerpt": "Luxury travel businesses invest heavily in acquiring and retaining high-value guests. There’s a largely untapped commercial opportunity in extending those relationships beyond the experiences they provide themselves.",
-      "cat": "innovation",
-      "geo": "international",
-      "geo_label": "International",
-      "date": "Il y a 2h",
-      "iso_date": "2026-12-24T10:34:00+00:00",
-      "alert": false
-    },
     {
       "id": "cc54a6c1d2ae328f0efeb8e4f80e15b8",
       "title": "Tourisme durable en Vendée : des Canadiens en visite au camping La Garangeoire à Saint-Julien-des-Landes - https://horticulture-abadie-pyrenees.com/",
@@ -23,8 +10,47 @@
       "cat": "tendance",
       "geo": "france",
       "geo_label": "Vendée",
-      "date": "Il y a 8h",
-      "iso_date": "2026-12-24T04:51:08+00:00",
+      "date": "Il y a 7h",
+      "iso_date": "2026-12-25T05:24:01+00:00",
+      "alert": false
+    },
+    {
+      "id": "3d4762cbc333658ec6880ede8fc354f0",
+      "title": "Un accident entre deux véhicules de tourisme fait sept victimes sur les routes de Vendée ce jeudi 24 décembre 2026 - Head Topics",
+      "source": "Google News",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcDlEbDZQQThDb2NYeTM0anhBSTZOZ0MzYlN3Ql9xUWkwUGtxRVN0VUMwdkg2SjJTUGdDSkE0amNGVFQ4bGEwVldfR0Y3c1dKb0NhMzNpSlRfSDlpRURKUmVfMUQ5QmtKT3VIN3R0N1dqRGtucmVzeUdTeWhPZVJVSHlZY1NYRWx5b3NfYTU3di1ZeEVGTmRiVm9B?oc=5",
+      "excerpt": "Un accident entre deux véhicules de tourisme fait sept victimes sur les routes de Vendée ce jeudi 24 décembre 2026&nbsp;&nbsp;Head Topics",
+      "cat": "tendance",
+      "geo": "france",
+      "geo_label": "Vendée",
+      "date": "Il y a 19h",
+      "iso_date": "2026-12-24T17:29:00+00:00",
+      "alert": false
+    },
+    {
+      "id": "ba312771124c4b2499779787b23dd032",
+      "title": "What Serena Hotels Reveals About Hospitality as Infrastructure",
+      "source": "Skift",
+      "link": "https://skift.com/2026/12/24/what-serena-hotels-reveals-about-hospitality-as-infrastructure/",
+      "excerpt": "In emerging markets, a dependable hotel is more than accommodation — it is soft infrastructure. Serena’s five-decade track record shows how long-term commitment builds local supply chains, careers, and convening spaces, while Kabul underscores the political risks no operator can ",
+      "cat": "tendance",
+      "geo": "international",
+      "geo_label": "International",
+      "date": "Il y a 21h",
+      "iso_date": "2026-12-24T15:17:33+00:00",
+      "alert": false
+    },
+    {
+      "id": "49ec4595dc9827d1d67265d3d6e8a380",
+      "title": "The Future Luxury Flagship: the Relationship Between Guest and Host",
+      "source": "Skift",
+      "link": "https://skift.com/2026/12/24/the-future-luxury-flagship-the-relationship-between-guest-and-host/",
+      "excerpt": "Luxury travel businesses invest heavily in acquiring and retaining high-value guests. There’s a largely untapped commercial opportunity in extending those relationships beyond the experiences they provide themselves.",
+      "cat": "innovation",
+      "geo": "international",
+      "geo_label": "International",
+      "date": "Il y a 1 j",
+      "iso_date": "2026-12-24T10:34:00+00:00",
       "alert": false
     },
     {
@@ -36,7 +62,7 @@
       "cat": "innovation",
       "geo": "international",
       "geo_label": "International",
-      "date": "Il y a 8h",
+      "date": "Il y a 1 j",
       "iso_date": "2026-12-24T04:10:24+00:00",
       "alert": false
     },
@@ -49,7 +75,7 @@
       "cat": "concurrence",
       "geo": "international",
       "geo_label": "International",
-      "date": "Il y a 17h",
+      "date": "Il y a 1 j",
       "iso_date": "2026-12-23T19:11:40+00:00",
       "alert": true
     },
@@ -62,7 +88,7 @@
       "cat": "tendance",
       "geo": "international",
       "geo_label": "International",
-      "date": "Il y a 18h",
+      "date": "Il y a 1 j",
       "iso_date": "2026-12-23T18:36:38+00:00",
       "alert": false
     },
@@ -75,7 +101,7 @@
       "cat": "tendance",
       "geo": "france",
       "geo_label": "France",
-      "date": "Il y a 19h",
+      "date": "Il y a 1 j",
       "iso_date": "2026-12-23T17:01:57+00:00",
       "alert": false
     },
@@ -88,7 +114,7 @@
       "cat": "tendance",
       "geo": "international",
       "geo_label": "International",
-      "date": "Il y a 20h",
+      "date": "Il y a 1 j",
       "iso_date": "2026-12-23T16:53:44+00:00",
       "alert": false
     },
@@ -101,7 +127,7 @@
       "cat": "innovation",
       "geo": "international",
       "geo_label": "International",
-      "date": "Il y a 20h",
+      "date": "Il y a 1 j",
       "iso_date": "2026-12-23T16:29:01+00:00",
       "alert": false
     },
@@ -114,7 +140,7 @@
       "cat": "tendance",
       "geo": "international",
       "geo_label": "International",
-      "date": "Il y a 20h",
+      "date": "Il y a 1 j",
       "iso_date": "2026-12-23T16:02:34+00:00",
       "alert": false
     },
@@ -127,21 +153,21 @@
       "cat": "concurrence",
       "geo": "international",
       "geo_label": "International",
-      "date": "Il y a 21h",
+      "date": "Il y a 1 j",
       "iso_date": "2026-12-23T15:29:46+00:00",
       "alert": false
     },
     {
-      "id": "2ffe36549888f2e46aee6b5087d84a5a",
-      "title": "Berkshire’s Delta Stake Shows Airlines Have Changed Since Buffett Called the Stocks a ‘Death Trap’",
-      "source": "Skift",
-      "link": "https://skift.com/2026/12/23/berkshires-delta-stake-shows-airlines-have-changed-since-buffett-called-the-stocks-a-death-trap/",
-      "excerpt": "Warren Buffett once held up airlines as the worst kind of business. Berkshire&apos;s return under Greg Abel is a bet on what Delta has become: a premium and loyalty company that also flies planes.",
+      "id": "9b4cbf79cf46a97385cef3e0b2e77051",
+      "title": "My Favorite Villa: I Celebrated a Milestone Birthday at This White Lotus–Worthy Thai Hideaway - Condé Nast Traveler",
+      "source": "Google News",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTTljM3pyZFJENUwyOENfckc1VGN5TDNDcFlRWkxNUjhmbTA0b1kwV3Z0SjZLSVd5TUR4VDlxS2ExVm9LTGhsOUZsQkxXTmwwcEJWY19venByYndOTDhZdmY3aHMzY0owdnc2cURNSkNxLUZKRlM0VmswWGJrNVU2T3NoYV9VU1NZYXZaX0pHTE11TUlwaDlHaGlHOXFxU3FHYl9xWnNnblFoaXNqRHN0ckU0NEYwV19wN2ZWcDNrQUNNX0U?oc=5",
+      "excerpt": "My Favorite Villa: I Celebrated a Milestone Birthday at This White Lotus–Worthy Thai Hideaway&nbsp;&nbsp;Condé Nast Traveler",
       "cat": "tendance",
       "geo": "international",
       "geo_label": "International",
-      "date": "Il y a 21h",
-      "iso_date": "2026-12-23T15:23:35+00:00",
+      "date": "Il y a 2 j",
+      "iso_date": "2026-12-23T12:00:00+00:00",
       "alert": false
     },
     {
@@ -153,7 +179,7 @@
       "cat": "tendance",
       "geo": "international",
       "geo_label": "International",
-      "date": "Il y a 1 j",
+      "date": "Il y a 2 j",
       "iso_date": "2026-12-23T09:08:51+00:00",
       "alert": false
     },
@@ -166,7 +192,7 @@
       "cat": "gastronomie",
       "geo": "france",
       "geo_label": "Anjou / Nantes",
-      "date": "Il y a 1 j",
+      "date": "Il y a 2 j",
       "iso_date": "2026-12-23T05:36:06+00:00",
       "alert": true
     },
@@ -179,22 +205,22 @@
       "cat": "concurrence",
       "geo": "france",
       "geo_label": "France",
-      "date": "Il y a 2 j",
+      "date": "Il y a 3 j",
       "iso_date": "2026-12-22T11:36:00+00:00",
       "alert": true
     },
     {
-      "id": "ba9cfae0f94713e6c0ed5749b9186fcc",
-      "title": "Encore un départ à L'Isle de Leos, l'hôtel 5 étoiles de Patrick Bruel : après un an dans le Vaucluse, le chef de partie rejoint un palace à Courchevel, Cheval Blanc du groupe LVMH - Yahoo Actualités",
+      "id": "e0bf33e55a0704d0b416a605f0c811e3",
+      "title": "Propriétaire du Prieuré, la Maison Younan licencie du personnel - Ouest-France",
       "source": "Google News",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRUhTRDZUM3BhQzBYczc5ZG1ZV1VodGNLTlluOU1nTElQMi1aRkVFa0NBTjhKbkVkamVjS05uLU5MSlNaSE93ZUh6TVp2bUJDTDJ4OC1wUUNRbTBxeEhVd3V0ejhRckVMSzN0cjQxdEUycFJsVHBobHhxNVdfc05yTzdiSQ?oc=5",
-      "excerpt": "Encore un départ à L'Isle de Leos, l'hôtel 5 étoiles de Patrick Bruel : après un an dans le Vaucluse, le chef de partie rejoint un palace à Courchevel, Cheval Blanc du groupe LVMH&nbsp;&nbsp;Yahoo Actualités",
-      "cat": "concurrence",
+      "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNUE5jNFZKUkE2WTBwYVhyc2ZjZHIxMHVaeXdydXFzX0dTLVI2MkZUanNDUXdZa0NFQVVnVnRKT0pvMFhEUFpOYlBHVUpFMXltUnpBN0pRZE5CdEJoSktpeE1wdXNJUWUtbjFZZ04xSG82RWNkYkhwZkZBbzN1OElfaVV3Yk1oYXdNb2FaVEJKRXRxb2JlQlFBWDdJdFFyek4yWjNiVVBzNTltX0pyeW1iVkZVMDU2eXpRMU9VcDlUNUc3TlNUZmRiZjdUM1k2SEROaW53dGhfbV9tZjd3ajBHYWZUQ2JrNTVTVFhIM1BBYjc5c2ZMb0xqd0FuREx1VWE1OTRPQ2NERjRCQm5BaGVKb0hzaW5PTC04eUJCZUtxRElXUEtpTnp4dmRodXBLTlpENlNOZjlvVjJZcnlRaTUxcQ?oc=5",
+      "excerpt": "Propriétaire du Prieuré, la Maison Younan licencie du personnel&nbsp;&nbsp;Ouest-France",
+      "cat": "tendance",
       "geo": "france",
       "geo_label": "France",
-      "date": "Il y a 2 j",
-      "iso_date": "2026-12-22T11:36:00+00:00",
-      "alert": true
+      "date": "Il y a 3 j",
+      "iso_date": "2026-12-22T08:44:08+00:00",
+      "alert": false
     },
     {
       "id": "470e9ab812fa7bbdf2598a7d5ed2e00f",
@@ -205,7 +231,7 @@
       "cat": "concurrence",
       "geo": "international",
       "geo_label": "International",
-      "date": "Il y a 2 j",
+      "date": "Il y a 3 j",
       "iso_date": "2026-12-22T02:58:00+00:00",
       "alert": false
     },
@@ -218,7 +244,7 @@
       "cat": "tendance",
       "geo": "international",
       "geo_label": "International",
-      "date": "Il y a 2 j",
+      "date": "Il y a 3 j",
       "iso_date": "2026-12-21T19:56:00+00:00",
       "alert": false
     },
@@ -231,7 +257,7 @@
       "cat": "ouverture",
       "geo": "france",
       "geo_label": "France",
-      "date": "Il y a 3 j",
+      "date": "Il y a 4 j",
       "iso_date": "2026-12-21T05:52:04+00:00",
       "alert": false
     },
@@ -244,7 +270,7 @@
       "cat": "concurrence",
       "geo": "france",
       "geo_label": "France",
-      "date": "Il y a 3 j",
+      "date": "Il y a 4 j",
       "iso_date": "2026-12-21T05:06:00+00:00",
       "alert": true
     },
@@ -257,7 +283,7 @@
       "cat": "concurrence",
       "geo": "france",
       "geo_label": "France",
-      "date": "Il y a 5 j",
+      "date": "Il y a 6 j",
       "iso_date": "2026-12-19T10:51:03+00:00",
       "alert": true
     },
@@ -270,7 +296,7 @@
       "cat": "concurrence",
       "geo": "international",
       "geo_label": "International",
-      "date": "Il y a 5 j",
+      "date": "Il y a 6 j",
       "iso_date": "2026-12-18T14:04:56+00:00",
       "alert": false
     },
@@ -283,8 +309,21 @@
       "cat": "tendance",
       "geo": "france",
       "geo_label": "France",
-      "date": "Il y a 6 j",
+      "date": "17/12/2026",
       "iso_date": "2026-12-17T13:01:01+00:00",
+      "alert": false
+    },
+    {
+      "id": "fcddca19fe93a2c45e7fe80c5c87a1b9",
+      "title": "Où dormir à Paris ? Hôtels, auberges, logements, hébergements, nos bons plans et bonnes adresses - Sortir à Paris",
+      "source": "Google News",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQci02XzVtNjFqRDRLZWV3YUlPbl9UN0F2emtMZS1SNkUwWGNKYXhCOWkwT3hFTVVyRnRsQVVPMEJBTF9kcjZTdnZMandubTVrNjZwQndNbWR0NXhLVE4tbHBaX2xwc1dnaE9iMzVfYWNhTVVwRHVVVk96SG5GdEUxQWRabjkzYm1odFRUYWVzejlabE5TM1pFdlN4VzI2UjRJUVFfaS0wOUVoTTFfZG80?oc=5",
+      "excerpt": "Où dormir à Paris ? Hôtels, auberges, logements, hébergements, nos bons plans et bonnes adresses&nbsp;&nbsp;Sortir à Paris",
+      "cat": "tendance",
+      "geo": "france",
+      "geo_label": "France",
+      "date": "17/12/2026",
+      "iso_date": "2026-12-17T08:00:00+00:00",
       "alert": false
     },
     {
@@ -340,16 +379,16 @@
       "alert": false
     },
     {
-      "id": "b6946c0c90d80fd8a3e6c79a1ee8854f",
+      "id": "d7f579d6065733a065a8883659ed1eb1",
       "title": "Fontenille Collection : L’hôtel Les Grands Carmes ouvrira ses portes - L'Hôtellerie Restauration",
       "source": "Google News",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONGcxb1VESmJwMzQxaUFTck9sRHhhM0pEdUJIRmhaZjdRSHd6SGFRXzdqNm82RzlsRE1maml0Wlk1UU1CTjExMFhxZE9wS2s0SzVTb1RoRG5pU2lrMWJibUlESTVPQjFXbzZHdkdLVXppUlQ3RHNDZF94emxtMTc2RHBva0c4Q0FiN1VhdGxqTmhGZ1pWWm1YQVdpdlZfWF95WF9wYg?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUVJtSUZFRG1oWDF3aHBBZHlRWGJScVRtNlZTTkhCWXJqcHBqMThxVjZmVFNXVjlIdHZoM19fRXZGelB6Tlo1X2xRTWlCc3JHZlVIVVp2amRGQVpkLXdrajZzU3BwbnJsTGVZcVpSNlI2bHBDcjBiaVZaRkxhN0ZkZ0FjWFBzSVRhcmRha3VqR1RSRXNBOGRrOG8xWm9Sd0RmYV82bQ?oc=5",
       "excerpt": "Fontenille Collection : L’hôtel Les Grands Carmes ouvrira ses portes&nbsp;&nbsp;L'Hôtellerie Restauration",
       "cat": "concurrence",
       "geo": "france",
       "geo_label": "France",
       "date": "15/12/2026",
-      "iso_date": "2026-12-15T10:28:42+00:00",
+      "iso_date": "2026-12-15T08:00:00+00:00",
       "alert": true
     },
     {
@@ -389,32 +428,6 @@
       "geo_label": "International",
       "date": "11/12/2026",
       "iso_date": "2026-12-11T17:26:44+00:00",
-      "alert": false
-    },
-    {
-      "id": "f38c285228bb546629ecb1ec984648bd",
-      "title": "Mandarin Oriental Grand Cayman Lands $335M JPMorgan Loan - Yahoo Finance",
-      "source": "Google News",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYUgwTk1UMm1IYXRoNzc4bW53QUhaUkdlNnZDMFZaRjZwd3lxTTB6R1VfMTY4UEotcnR0MlE3RnBUazlsdHVFc01RWkZhYkY5ckpCZUhPS2djb2VEeXR2RG1CWFFYNTZKcTJxNDhpb2k5TzcteUFpXzR3N3M0clJib3JJV1htZ3BZb2JJUnBrSnlxSmlHdm1wdHdVWWtNNVU?oc=5",
-      "excerpt": "Mandarin Oriental Grand Cayman Lands $335M JPMorgan Loan&nbsp;&nbsp;Yahoo Finance",
-      "cat": "concurrence",
-      "geo": "international",
-      "geo_label": "International",
-      "date": "11/12/2026",
-      "iso_date": "2026-12-11T08:00:00+00:00",
-      "alert": false
-    },
-    {
-      "id": "a7536abcf431a95546993748167a0d85",
-      "title": "Airbnb place la Vendée devant les Alpes, cette région française domine les recherches hivernales - Paris Select Book",
-      "source": "Google News",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZlFUYmNyZkR4bjdobEdKekw2RlM0N25YVlo3RldOaFl3NlNqSUp5OWZyRG1USU5ZYWM4ajY4NWo2dktfYVRlMG0zSm1nWVh4Uk9MOTJyenBrU3pqMXFSZXl5WmpwLUcyQ19oNEhyVjBTaTdLMVlwVEFWcEJNMG9pZXhUQmVPVE1NdDIzMVA1V0VYTFQ2WjU5cUJfa2ZPbEkzUVlpWmZPeURnU3Y0RWRBQ2FIN2xLaDFzcXJhZ0xiVEJxZkVOb3dKME9nMk5FODI5QmhKVjZ3?oc=5",
-      "excerpt": "Airbnb place la Vendée devant les Alpes, cette région française domine les recherches hivernales&nbsp;&nbsp;Paris Select Book",
-      "cat": "tendance",
-      "geo": "france",
-      "geo_label": "Vendée",
-      "date": "10/12/2026",
-      "iso_date": "2026-12-10T07:06:46+00:00",
       "alert": false
     },
     {
@@ -492,7 +505,7 @@
       "geo": "france",
       "geo_label": "France",
       "date": "01/12/2026",
-      "iso_date": "2026-12-01T15:02:02+00:00",
+      "iso_date": "2026-12-01T08:00:00+00:00",
       "alert": true
     },
     {
@@ -517,19 +530,6 @@
       "cat": "tendance",
       "geo": "france",
       "geo_label": "France",
-      "date": "28/11/2026",
-      "iso_date": "2026-11-28T08:00:00+00:00",
-      "alert": false
-    },
-    {
-      "id": "d5577baad37876482742ece958e277c2",
-      "title": "Rwanda’s Ultra-Luxury Hotel List Grows to Twelve - KT PRESS -",
-      "source": "Google News",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRFRlblhGQ1NQUVpycUF0ZS1RMk45enQ3VENsQU5kYlh6UGdLSE4wM1Nrb2g5aVk0NFpZN09xM0Q2UThPTjUxQ1lwbUgxdGNWQ3JzdFVYUUZZNEpCbl8xR0NObWhkS2hEZXQ5VzIyUUZ3bGVVTVA0Y1VHMGh4eEx1Szk5LURSZw?oc=5",
-      "excerpt": "Rwanda’s Ultra-Luxury Hotel List Grows to Twelve&nbsp;&nbsp;KT PRESS -",
-      "cat": "tendance",
-      "geo": "international",
-      "geo_label": "International",
       "date": "28/11/2026",
       "iso_date": "2026-11-28T08:00:00+00:00",
       "alert": false
@@ -626,19 +626,6 @@
       "alert": false
     },
     {
-      "id": "5cc86ff29b23af089128a0e078fa47d4",
-      "title": "La Caisse d'Epargne Bretagne Pays de Loire monte un financement à trois banques pour l'hôtel Accor de Belle-Île - Le Journal des Entreprises",
-      "source": "Google News",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONkRQc0dMZXJpR1ZNT2VIQUtGdVZXdnRmS0ctT3pEd01iendyYUw0OWZ0eElWWTA5aUQ1YjBQbUFkbjd6NHhMWFBTdThMWjBMUnY1eEZRcF9DaUdSU2tQT2FNbGhib1VTMUJWOWxuOUZ1MmpNOFZTMk9tZks1YjVIRl9UaEdjcmN2b3g5blA5NFRNM2otN0NnWDlpUFVwVm9IVnU2UzNqclRWbGQzR0F6aldrclN3TlQ3SGVuSGQ4VFdkdkxfbHNNYmZkRTFLV0UtTHRsdXVuU2hsSDE2dkFUZ2xRbi1iQ1Fi?oc=5",
-      "excerpt": "La Caisse d'Epargne Bretagne Pays de Loire monte un financement à trois banques pour l'hôtel Accor de Belle-Île&nbsp;&nbsp;Le Journal des Entreprises",
-      "cat": "tendance",
-      "geo": "france",
-      "geo_label": "Pays de la Loire",
-      "date": "24/11/2026",
-      "iso_date": "2026-11-24T08:00:00+00:00",
-      "alert": false
-    },
-    {
       "id": "046df92ac016973fbec2040c76921f13",
       "title": "\"Une bulle dans le quotidien\" : comment le \"splunch\", mi-spa, mi lunch, relance la fréquentation de l'hôtellerie de luxe - franceinfo",
       "source": "Google News",
@@ -678,11 +665,24 @@
       "alert": false
     },
     {
+      "id": "6f36d055b5946f053ec81b75d78ed0ae",
+      "title": "Un accident entre deux véhicules provoque un bouchon sur l’A11 près d’Angers - Ouest-France",
+      "source": "Google News",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPYWx2ajNlZXE1MS1KSU5wQ2E1NThHcUxPbWhsVDd3R3pjZTUxQnpZWkYtSVU4N1BpS0VEbHIyUTFHdVlGRW82cXk2Zmg3b3BiV2owX2tWdHhoWEQ1WFNnMVBLa3JDT1BFcU5QVXc0VDR0dTBVVUdfNzJqdnBhSEhuSk50ZVN3NTBuLTU0WnhRTk1XZ0VyMTVqRWY1OUtMQjI4SXNidmpzR2F2c19lUGNEYkJWaW1HV2xDLU54Z3l4UTMwU284Q3d6VlIyclJhT2Y2TjROVExpXy1kNGRjYUJvWE9TLVpkZWYxSkJjQTFrNkdfdk80UTdtcUNOa0FGdw?oc=5",
+      "excerpt": "Un accident entre deux véhicules provoque un bouchon sur l’A11 près d’Angers&nbsp;&nbsp;Ouest-France",
+      "cat": "tendance",
+      "geo": "france",
+      "geo_label": "Anjou / Nantes",
+      "date": "19/11/2026",
+      "iso_date": "2026-11-19T08:00:00+00:00",
+      "alert": true
+    },
+    {
       "id": "4c0f3e65f73a576e17e315e41ef69d7f",
-      "title": "Les trains de Noël les plus magiques d'Europe cet hiver - Euronews",
+      "title": "Les trains de Noël les plus magiques d'Europe cet hiver - Euronews.com",
       "source": "Google News",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSjlaQzZYZllsNkFLNXFGc196WVVjMGpCYWlleFJ5QXI1QkdzNkRVUm5zcjFKVHFLaEluTnZORDA2emVJbUtaSnRTNlc2NWwtWUxESE80SHMwbjdsQ2piTWVVYUs1NHUxSEo0VzJRYTZoRzc4WTJZemVhUDN2RVdqRkx2UGhHSFhfcXZJTUJlYWdqUDA?oc=5",
-      "excerpt": "Les trains de Noël les plus magiques d'Europe cet hiver&nbsp;&nbsp;Euronews",
+      "excerpt": "Les trains de Noël les plus magiques d'Europe cet hiver&nbsp;&nbsp;Euronews.com",
       "cat": "tendance",
       "geo": "france",
       "geo_label": "France",
@@ -741,6 +741,19 @@
       "date": "16/11/2026",
       "iso_date": "2026-11-16T08:00:00+00:00",
       "alert": true
+    },
+    {
+      "id": "45da9b897a75bbf015189964ad919be4",
+      "title": "Voici l'hôtel de luxe secret à 20 km de Bordeaux où les Bleus se cachent avant le match France-Turquie - Le Bonbon",
+      "source": "Google News",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMm5pVGtnQmh6WFZ0M1lkWUdsNmlFRFZiWW85aC03SW05NkhIajlmX2E5cEtDN0ZoSE50dmVudWJ0Y2tiSWgzakdDWGZ5UW1mSFFtNEdtNlBKa0QwSWNDcGh6Yl9fZlVveVBPd0lWTHRIbFN4eVB1N2ZYaXpTd3F5U3BUSXE3dE9nM1IwUHNHY1p3bHVHX3VlV1hQd1A3ZXI3V185Ul9RZHU1S1dNbExSOVJURklGTk42UkZwMUVVUU4?oc=5",
+      "excerpt": "Voici l'hôtel de luxe secret à 20 km de Bordeaux où les Bleus se cachent avant le match France-Turquie&nbsp;&nbsp;Le Bonbon",
+      "cat": "tendance",
+      "geo": "france",
+      "geo_label": "France",
+      "date": "12/11/2026",
+      "iso_date": "2026-11-12T08:00:00+00:00",
+      "alert": false
     },
     {
       "id": "a0fc3994ad217c8ba3874c1146b5cf98",
@@ -912,6 +925,19 @@
       "alert": false
     },
     {
+      "id": "8d21c270510d2a6798dc364f990cdebe",
+      "title": "Vincent Billiard prend la direction des Opérations de Cheval Blanc et quitte le groupe Rosewood - Hospitality ON",
+      "source": "Google News",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRHZmZ0FEUXFNQ0xucVNyckFKMWVCZmZEQVpMTXFCTHRaazZNaDA1OHpoVDhadThKU29tV0ZlbnhIaEdpSDNCZWFpVFE1dmd6aTk2blZpbVdIN09TMk9ZbkdHWTRLbWhGal9US0YteWNHeHRzTzVjejFxT1ZVS0E2V25xQXdmRWNwYmxmNUtqcWVYVDRBRU5KckI0VlRMRnQwQkJsT1daYjdaT251aWE0OWdBSEdwUnpwRlFRekNCNlhWcHA1eGc?oc=5",
+      "excerpt": "Vincent Billiard prend la direction des Opérations de Cheval Blanc et quitte le groupe Rosewood&nbsp;&nbsp;Hospitality ON",
+      "cat": "concurrence",
+      "geo": "france",
+      "geo_label": "France",
+      "date": "01/10/2026",
+      "iso_date": "2026-10-01T07:00:00+00:00",
+      "alert": true
+    },
+    {
       "id": "199c4059b7768772ec7ec6a2d2083839",
       "title": "The Wildest New Hotel Designs At The 2026 Radical Innovation Awards - Forbes",
       "source": "Google News",
@@ -990,19 +1016,6 @@
       "alert": true
     },
     {
-      "id": "8869081c3a459e7cbe59589a8e48f58a",
-      "title": "Stéphane Courbit rachète le mythique hôtel Guanahani à Saint-Barth - Les Echos",
-      "source": "Google News",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYzVCVzdILTNvQzVGazJ3Zmk1NUJLeEdKQ2JkTDZQa0lxcjZpNmxUMjFpUUJfbFgtXzJuaGV6aWRsdkJVRXE1TUQ0NjZIdzU4cU0ycXBSaURZR1N2SmRnUGVRMGpObkNFOVM1QndTWWIzYWw1Y1BBWXk0a2QwOEJuZXhwclVvZzlwWl9YZVNuRUVrbzY1aHJfY0piU0QycFp6TldqOWRSdWc4R0Z5OEtYUUZ5SlI?oc=5",
-      "excerpt": "Stéphane Courbit rachète le mythique hôtel Guanahani à Saint-Barth&nbsp;&nbsp;Les Echos",
-      "cat": "tendance",
-      "geo": "france",
-      "geo_label": "France",
-      "date": "18/09/2026",
-      "iso_date": "2026-09-18T07:00:00+00:00",
-      "alert": false
-    },
-    {
       "id": "56798a715d2b4682516e6282894d36f5",
       "title": "Vendée : cinq hôtels où prendre le large avant l’automne - Le Figaro",
       "source": "Google News",
@@ -1026,6 +1039,19 @@
       "geo_label": "Val de Loire",
       "date": "02/09/2026",
       "iso_date": "2026-09-02T07:00:00+00:00",
+      "alert": false
+    },
+    {
+      "id": "9e1d7407e074fc1a9f46f05bbf02956f",
+      "title": "INFO OUEST-FRANCE. Pourquoi le chef étoilé est écarté de son restaurant après 13 ans de service à l’abbaye de Fontevraud - maville.com",
+      "source": "Google News",
+      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQVjBFMWg2WEUwRkJaYkFEUUpJRndUZ1NLcHR6VjdqanNZSlFhX1hVQWpER2hoVWpQSjFQQ0pXVllyWElGME5lY1R6R29JVXhLcG91dXVFMzlkWUVEaDZIRy13NXA3empMYU5BOVlFVlB4bE5yUDNnM0Y3Tmh6TzdfSXY3SGFuQW54aWNPcFpxMDhoa2hTUnJKMDBiM29kUncwTHRWOGVoZ2FveFk2a0xlUDVURExDZ3lCM0RXUEZsME13enhwVHcyVGoxR29lN2hwcjNQRUZJdDc2LVhUVzBHMXVYalBLVVBXYzhjUVZIcnVibjBfUVBrZ0N2U3JFc1VGeXVIcVVBd3dndm8?oc=5",
+      "excerpt": "INFO OUEST-FRANCE. Pourquoi le chef étoilé est écarté de son restaurant après 13 ans de service à l’abbaye de Fontevraud&nbsp;&nbsp;maville.com",
+      "cat": "gastronomie",
+      "geo": "france",
+      "geo_label": "Anjou / Nantes",
+      "date": "01/09/2026",
+      "iso_date": "2026-09-01T07:00:00+00:00",
       "alert": false
     },
     {
@@ -1094,6 +1120,19 @@
       "alert": true
     },
     {
+      "id": "f7023318f824a8a2d22da6a1bf1e3d41",
+      "title": "\"Nous, ce qu'on cherche, c'est la tranquillité\" : ces Français qui passent leurs vacances en mode slow tourisme - TF1 Info",
+      "source": "Google News",
+      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPWlhWRFprYU1xNTVHSzFUaVdpaGVsWGxoMGs5NU45RjlRQkQ5UUY4OTJIOHkyeHpFWkltbGxiUWd5MXRWVWxJRXJnTDFvemllZ2tmZ2g1Y0ZHNi11OG41YUhaTWZLR2FVcmlxVXk4WDFtcFZidUUtNGRDajMwX2U0V3h3bm45cENjMGYyekU1WE5sanptdWpFc29hcXkxTXV1Ukl1N3ZTSWxRN21HTTN2LW9KTkd1RlI5c3N2RUNaZ2U0S1Y2UUE2VElrUzU0amNwNjNIR0V5T0pmOFRHY1dwZWVOM0E5ellzU0E5MlhPMXdBQlFMQlh4Ty1PbE1hcF9GTXoxQzhJNFFpWHdhaFN2ejRxQm9fODQ?oc=5",
+      "excerpt": "\"Nous, ce qu'on cherche, c'est la tranquillité\" : ces Français qui passent leurs vacances en mode slow tourisme&nbsp;&nbsp;TF1 Info",
+      "cat": "tendance",
+      "geo": "france",
+      "geo_label": "France",
+      "date": "19/08/2026",
+      "iso_date": "2026-08-19T07:00:00+00:00",
+      "alert": true
+    },
+    {
       "id": "2c69ccb998b7e85f617eb79e9837b7db",
       "title": "State of luxury: how hotels are evolving into galleries, wellness labs and private clubs - the50.com",
       "source": "Google News",
@@ -1104,19 +1143,6 @@
       "geo_label": "International",
       "date": "19/08/2026",
       "iso_date": "2026-08-19T07:00:00+00:00",
-      "alert": false
-    },
-    {
-      "id": "8fdb8375c0187c6b7f8b489a33afa721",
-      "title": "Golf : les hôtels de luxe sur les plus beaux parcours de France - YONDER",
-      "source": "Google News",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQM2k1WWhMdGdNN2haZ2JhS1pYaThLVVJyQi1MeThjdy1KRUMwR1gxM0RZMTZHajFXVi15VVphYlZ3aEt1eExPMThoQlVDaTlZTzlKbUNJVm9JWURRNEtvRkM4RUV2WS1DalVkSnZ4RFotTTJGME5uSHA2S1dZQlFxZU56dw?oc=5",
-      "excerpt": "Golf : les hôtels de luxe sur les plus beaux parcours de France&nbsp;&nbsp;YONDER",
-      "cat": "tendance",
-      "geo": "france",
-      "geo_label": "France",
-      "date": "15/08/2026",
-      "iso_date": "2026-08-15T07:00:00+00:00",
       "alert": false
     },
     {
@@ -1328,19 +1354,6 @@
       "alert": true
     },
     {
-      "id": "d5a12435126b61a1af40c43f7ab1b14c",
-      "title": "Cet été, quinze tickets d’or cachés dans le magazine Anjou le mag ! - angers-infos.fr",
-      "source": "Google News",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPc1l6SUkwbXZmZFFjVTl2TmNOZGJ2RHpPaV9aMWNMei1UWHVMSnlPb3kxWDd2ZHNGWjV3dEhON2Q4aVo1VG5Ka0hFbGN6MllKX2lMSGt3NHhpdWpremZNUmdKWVh3XzdjeFhYeHgyUnFpSjgybXF6dThwQ2g0Vmc5YjhDQnYtWnh0Q2VYWF85R3V3Zw?oc=5",
-      "excerpt": "Cet été, quinze tickets d’or cachés dans le magazine Anjou le mag !&nbsp;&nbsp;angers-infos.fr",
-      "cat": "tendance",
-      "geo": "france",
-      "geo_label": "Anjou / Nantes",
-      "date": "27/06/2026",
-      "iso_date": "2026-06-27T07:00:00+00:00",
-      "alert": true
-    },
-    {
       "id": "decb6fbe50f6309d633397d299ac0984",
       "title": "À Rezé, des travaux dans les quartiers Hôtel de ville et Château - Nantes, ville et métropole",
       "source": "Google News",
@@ -1445,16 +1458,16 @@
       "alert": true
     },
     {
-      "id": "79276389749fb5dabac70be561108fdc",
-      "title": "Hôtellerie de luxe : quatre grands hôtels sur le point de perdre leur statut de palace - CNews",
+      "id": "71d972d4b1c6b189e33501821ac76a30",
+      "title": "Green human resource management and employee retention: the roles of innovative climate, knowledge sharing, and mindfulness in Vietnamese luxury hotels | Humanities and Social Sciences Communications - Nature",
       "source": "Google News",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWV9Ga2FCOTdPeXUzVVhWMnIzeE9wY1ZteU1tOVRRNFN3MUxITzlUeWNYOUdWYVhKWnBfTWVRd19mTlNlU2lSTnhNcUQzTWF1UGp6elBWUkZINE9KdURvMFQyTmFUSTNXZnJKQ0F4VnF0TW1SQUgzMVpLcy00Nm8zcnZmOWhHcW9FVGNrdmZVREtnNG5Ga1FfcGVvd2R4SkphUjBQQWZxc0tvVnlRYm5xNTQySzNxdw?oc=5",
-      "excerpt": "Hôtellerie de luxe : quatre grands hôtels sur le point de perdre leur statut de palace&nbsp;&nbsp;CNews",
-      "cat": "tendance",
-      "geo": "france",
-      "geo_label": "France",
-      "date": "17/05/2026",
-      "iso_date": "2026-05-17T07:00:00+00:00",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GSXlJOGxEd3A5RmJXbFlIUWZab0tQZGFDOG1qMURHajdEQjB4Q0RJUDB2eFBJcU5jbWVZOVk4eEpYTjFWRndRVV9ocUIyUTVVTF9fR1Zqc29CYlJUX0g4?oc=5",
+      "excerpt": "Green human resource management and employee retention: the roles of innovative climate, knowledge sharing, and mindfulness in Vietnamese luxury hotels | Humanities and Social Sciences Communications&nbsp;&nbsp;Nature",
+      "cat": "innovation",
+      "geo": "international",
+      "geo_label": "International",
+      "date": "22/05/2026",
+      "iso_date": "2026-05-22T07:00:00+00:00",
       "alert": false
     },
     {
@@ -1471,14 +1484,27 @@
       "alert": false
     },
     {
+      "id": "f11e841ecf7538eed1c3fdc54ca7bb8a",
+      "title": "Les meilleurs hôtels pour un séminaire dans le sud de la France - YONDER",
+      "source": "Google News",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcUpYbDF3WkNLLUJQWFpTclRGRjJNaU12eE1kc1VyRlJsQy1XenI3RDh0UzA4cEY2dElQRDkzSnJsMUtvRTZqRlZQMFFjaUJjNEdlRy1CeVVac0lkbVBMZzZob3d2Ry1zSWZidEJwQU9LLTBvTmJIVngwdUpoODZkaQ?oc=5",
+      "excerpt": "Les meilleurs hôtels pour un séminaire dans le sud de la France&nbsp;&nbsp;YONDER",
+      "cat": "mice",
+      "geo": "france",
+      "geo_label": "France",
+      "date": "07/05/2026",
+      "iso_date": "2026-05-07T07:00:00+00:00",
+      "alert": false
+    },
+    {
       "id": "cd43c61979863ed61c9fdcb40e8f711a",
       "title": "L’ancien siège de Maisons du monde s’est transformé en hôtel de luxe : visite guidée à une semaine de l’ouverture - Ouest-France",
       "source": "Google News",
       "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQYzZwZUtsQjFZNVZkbnV5cmZuR3NiSXVEOU1Td012ZTdXRmF5TTd5bi1SaFlVVlhUYW9SSFcxbzlIYlNoSzRTV2tSWFJ0a3p3YlV4NGI3VVdqb01HMzBTT3JuZXNsZ0tZd2cxSmtJOU8xb2UteFNMZVlDTG50MGFuWU1kYlRSTTBuajU0RGF0aVEyNVFHaHR6bk1GN1hJc3A0V2FyZEY0a3dKX3RZUGZTN24yYW1MTzBDcG9jYmJmYWVNZE50Mll3cUlNbjVuLUdqalQxdUJWalg3RDh5RnZUZkQ4QnZFY05JM2Utdi1JSHM0eC1LZ1JmeFBySHlrSzAtRXgwWmJWUnh3Z1NoRVJoLXNrXzhtcDkxUGV0NDQyT2pvMi0xN3pSRWdTZnc1Z0k?oc=5",
       "excerpt": "L’ancien siège de Maisons du monde s’est transformé en hôtel de luxe : visite guidée à une semaine de l’ouverture&nbsp;&nbsp;Ouest-France",
       "cat": "ouverture",
-      "geo": "europe",
-      "geo_label": "Val de Loire",
+      "geo": "france",
+      "geo_label": "Vertou",
       "date": "07/05/2026",
       "iso_date": "2026-05-07T07:00:00+00:00",
       "alert": true
@@ -1510,6 +1536,19 @@
       "alert": false
     },
     {
+      "id": "ac9c7a7adafb5b8ce449249b242af84e",
+      "title": "Les meilleurs hôtels proches des châteaux de la Loire - vsd.fr",
+      "source": "Google News",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jZ0RCaklkbGpUQUNiaHZZNS1QNFdIR2hscG5MSUxacnhjUElxbVBfTjZxTTVBVVRoSENfVGViM2lDdzE2YnZzRzA3RGJXQWZZLWJrTktUeGthOWM?oc=5",
+      "excerpt": "Les meilleurs hôtels proches des châteaux de la Loire&nbsp;&nbsp;vsd.fr",
+      "cat": "tendance",
+      "geo": "europe",
+      "geo_label": "Val de Loire",
+      "date": "24/04/2026",
+      "iso_date": "2026-04-24T07:00:00+00:00",
+      "alert": false
+    },
+    {
       "id": "a308203f8e3f590b11928137493dc99d",
       "title": "Idée escapade : Le Château de Fiac, le luxe contemporain - InfoTravel.fr",
       "source": "Google News",
@@ -1521,45 +1560,6 @@
       "date": "20/04/2026",
       "iso_date": "2026-04-20T07:00:00+00:00",
       "alert": false
-    },
-    {
-      "id": "26251a508dc1c32f4bad97c1fd313063",
-      "title": "Fontenille Collection, le pari du luxe hôtelier accessible - Les Echos",
-      "source": "Google News",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQzBKV3NieGNUd1N5bFh3QTVaeGtBR1hoNktwbDVyZS1nUUdZTTQ0TmRvMS1BRzAxNl9SNW9uV3Vhd1NwdDNwR2NxczJyTzJPcVJnaW1USHo3VG1mUjdmNXBwZlh1WUlnNk01LVdoM3FuLVV2RHVacHFZT3RUb1FIQXAxMnRiNGRXOXNUWjVyMnJsdWcwaHJMeEh2Vkk4QmMycWo2Ymd0bWM?oc=5",
-      "excerpt": "Fontenille Collection, le pari du luxe hôtelier accessible&nbsp;&nbsp;Les Echos",
-      "cat": "concurrence",
-      "geo": "france",
-      "geo_label": "France",
-      "date": "17/04/2026",
-      "iso_date": "2026-04-17T07:00:00+00:00",
-      "alert": true
-    },
-    {
-      "id": "fb0c715e1feb2532c6793cfd2bf61da2",
-      "title": "Loire-Atlantique : Cet hôtel offre à ses clients une ristourne d’un euro par millimètre de pluie - 20 Minutes",
-      "source": "Google News",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUHJIZ29kWXRmRzFNa0lzVzlMV2JnODZpTXlVc0RIT3RhdmhTQTByN210a3BpTVdkMTdSRW52eHVnLUxVVTB3UWhMNGlja011T1RjOWFoa2ZLdzJ4dUVCNUloZDdEVWJ5UzFDWGNSalZGa251WmExZDh3UFVqYTRvWHN4STdkUWhQajhzM3F0OVpHR1ZldmQ4S2JoMTVodUFmOWtLNnB3TWhacGpTaG1MejRmZWxtaUxZTVE?oc=5",
-      "excerpt": "Loire-Atlantique : Cet hôtel offre à ses clients une ristourne d’un euro par millimètre de pluie&nbsp;&nbsp;20 Minutes",
-      "cat": "tendance",
-      "geo": "france",
-      "geo_label": "Loire-Atlantique",
-      "date": "13/04/2026",
-      "iso_date": "2026-04-13T07:00:00+00:00",
-      "alert": true
-    },
-    {
-      "id": "d7911b477259c5da182002b17d9fac45",
-      "title": "Nantes : 5 hôtels de charme pour un week‑end entre château et Graslin - Le Figaro",
-      "source": "Google News",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYWNNT1BNWWFVNFJzRzJDQXRrSkQxM0dxNlBUMDBiQk5vd2pYbkpXRGd1bzJnUkptX0lhYjlHRGpYRXNIMFdTZmdseHJqbnFGbDRhWmRxSUpLS0E3azBLV3JheFdyWTljSElPd2ZFZU1mX1Y3UUl3ZXNVU1NZR2FnMGk1dVVjYVFWa1FESUlUcC1SQXdUNFh0ODRDUE40QkV3T1RMZkNaZFZ0Y192TVFub3dhSkFvQQ?oc=5",
-      "excerpt": "Nantes : 5 hôtels de charme pour un week‑end entre château et Graslin&nbsp;&nbsp;Le Figaro",
-      "cat": "tendance",
-      "geo": "france",
-      "geo_label": "Loire-Atlantique",
-      "date": "08/04/2026",
-      "iso_date": "2026-04-08T07:00:00+00:00",
-      "alert": true
     }
   ]
 }
